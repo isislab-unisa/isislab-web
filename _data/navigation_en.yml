@@ -22,11 +22,13 @@
   url: /en/courses-and-cloud-computing/
   children:
   - title: Courses
-    url: /en/courses-and-cloud-computing/
+    url: /en/courses/
+  - title: Cloud Computing
+    url: /en/cloud-computing/  
   - title: Theses and Internships
     url: /en/tesi-e-tirocini/
   - title: Resources and Seminars
-    url: /en/resources-and-seminars/
+  url: /en/resources-and-seminars/
 #- title: Third mission
  # url: /en/dissemination-and-schools/
   #children:

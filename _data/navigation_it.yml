@@ -22,7 +22,9 @@
   url: /corsi-e-cloud-computing/
   children:
   - title: Corsi
-    url: /corsi-e-cloud-computing/
+    url: /corsi/
+  - title: Cloud Computing
+    url: /cloud-computing/  
   - title: Tesi e tirocini
     url: /tesi-e-tirocini/
   - title: Risorse e seminari
