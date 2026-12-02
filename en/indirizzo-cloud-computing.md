@@ -1,15 +1,20 @@
 ---
 layout: page
-title: Cloud Computing study path
+title: Cloud Computing Track
 section: Teaching
-description: Computing across distributed and cloud infrastructures.
-permalink: /en/indirizzo-cloud-computing/
-alt_url: /indirizzo-cloud-computing/
+description: An introduction to cloud and edge computing at ISISLab.
+permalink: /en/cloud-computing/
 lang: en
+alt_url: /cloud-computing/
 ---
-## Cloud Computing study path
 
-The Cloud Computing study path focuses on foundations and applications of distributed computation, modern platforms and software architectures.
+## Cloud and Edge Computing
 
-Students may explore these subjects in project work, lab activities and research theses.
+ISISLab’s main research areas include cloud computing, edge computing, parallel architectures, and the distribution of applications and data across multiple nodes.
+
+For current information on courses, requirements, and track availability, visit the [Department of Computer Science website](https://www.di.unisa.it/).
+
+## Related Resources
+
+For an introduction to performance, scalability, and simulation, explore ISISLab’s [research on distributed and parallel computing]({{ '/en/research-area/' | relative_url }}) and [projects]({{ '/en/projects/' | relative_url }}).
 
