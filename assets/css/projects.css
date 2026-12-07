@@ -659,24 +659,47 @@
   /* Loghi nelle card */
 
   .project-card-logos {
-    min-height: 165px;
+    min-height: 0;
+    gap: 10px;
+    padding: 10px 12px;
+  }
+
+  .project-card {
+    height: auto;
+  }
+
+  .project-card-link {
+    height: auto;
+  }
+
+  .project-card-title-band {
+    min-height: 60px;
+    padding: 10px 12px;
+  }
+
+  .project-card-title-band .project-card-title {
+    font-size: 1rem;
+  }
+
+  .project-card-partners {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
-    padding: 5px;
   }
 
   .project-card-partners img {
-    max-width: 140px;
-    height: 60px;
+    max-width: 220px;
+    height: 85px;
+    margin: 0 auto;
   }
 
   .project-card-partners img:only-child {
-    max-width: 185px;
-    height: 80px;
+    max-width: 240px;
+    height: 95px;
   }
 
   .project-card-partners img:nth-child(1):nth-last-child(2),
   .project-card-partners img:nth-child(2):last-child {
-    max-width: 190px;
+    max-width: 220px;
     height: 85px;
   }
 
@@ -685,8 +708,8 @@
   }
 
   .project-card-main-logo img {
-    max-width: 210px;
-    height: 95px;
+    max-width: 220px;
+    height: 90px;
   }
 
 
