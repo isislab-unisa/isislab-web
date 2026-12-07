@@ -1,0 +1,6 @@
+{%- assign lang = include.lang | default: page.lang | default: "it" -%}
+
+<link rel="stylesheet" href="{{ '/assets/css/projects-layout.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/projects.css' | relative_url }}">
+
+{% include projects-app.html lang=lang %}

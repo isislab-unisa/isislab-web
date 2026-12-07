@@ -1,0 +1,31 @@
+{%- assign lang = page.lang | default: "it" | slice: 0, 2 -%}
+<link rel="stylesheet" href="{{ '/assets/css/projects.css' | relative_url }}">
+
+<div
+  id="projects-app"
+  class="projects-app projects-detail-page"
+  data-language="{{ lang }}"
+  data-view="detail"
+>
+  <script type="application/json" id="projects-data">
+    {{ site.data.projects | jsonify }}
+  </script>
+
+  <script type="application/json" id="projects-config">
+    {{ site.data['projects-config'] | jsonify }}
+  </script>
+
+  <script type="application/json" id="projects-taxonomy">
+    {{ site.data['projects-taxonomy'] | jsonify }}
+  </script>
+
+  <div class="projects-loading" role="status">
+    {% if lang == "en" %}
+      Loading project...
+    {% else %}
+      Caricamento progetto...
+    {% endif %}
+  </div>
+</div>
+
+<script src="{{ '/assets/js/projects.js' | relative_url }}" defer></script>

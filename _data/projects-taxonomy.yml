@@ -1,0 +1,95 @@
+
+schema_version: 2
+
+thematic_areas:
+  - id: artificial-intelligence-data
+    label:
+      it: "Intelligenza artificiale e dati"
+      en: "Artificial intelligence and data"
+    keywords:
+      it: []
+      en: []
+
+  - id: high-performance-computing
+    label:
+      it: "High Performance Computing"
+      en: "High Performance Computing"
+    keywords:
+      it: []
+      en: []
+
+  - id: cultural-heritage
+    label:
+      it: "Beni culturali e patrimonio"
+      en: "Cultural heritage"
+    keywords:
+      it: []
+      en: []
+
+  - id: cybersecurity
+    label:
+      it: "Cybersecurity"
+      en: "Cybersecurity"
+    keywords:
+      it: []
+      en: []
+
+  - id: extended-reality
+    label:
+      it: "Realtà estesa e ambienti immersivi"
+      en: "Extended reality and immersive environments"
+    keywords:
+      it: []
+      en: []
+
+  - id: semantic-web-knowledge-graphs
+    label:
+      it: "Semantic Web e Knowledge Graph"
+      en: "Semantic Web and Knowledge Graphs"
+    keywords:
+      it: []
+      en: []
+
+  - id: software-systems
+    label:
+      it: "Ingegneria del software e sistemi real-time"
+      en: "Software engineering and real-time systems"
+    keywords:
+      it: []
+      en: []
+
+  - id: education-training
+    label:
+      it: "Formazione e didattica"
+      en: "Education and training"
+    keywords:
+      it: []
+      en: []
+
+  - id: public-administration-transparency
+    label:
+      it: "Pubblica amministrazione e trasparenza"
+      en: "Public administration and transparency"
+    keywords:
+      it: []
+      en: []
+
+  - id: social-networks-digital-communities
+    label:
+      it: "Social network e comunità digitali"
+      en: "Social networks and digital communities"
+    keywords:
+      it: []
+      en: []
+
+# Le assegnazioni saranno inserite soltanto dopo
+# aver verificato descrizioni, obiettivi e keywords.
+project_assignments: {}
+
+assignment_policy:
+  allow_multiple_areas_per_project: true
+  derive_automatically_from_title: false
+  require_source_validation: true
+  notes:
+    it: "Non assegnare un progetto a un'area basandosi soltanto sul titolo. Usare descrizione, obiettivi e keywords presenti in projects.yml. Un progetto può appartenere a più aree."
+    en: "Do not assign a project to an area based only on its title. Use descriptions, objectives and keywords in projects.yml. A project may belong to multiple areas."

@@ -1,0 +1,33 @@
+
+{%- assign projects_data = site.data.projects -%}
+{%- assign projects_config = site.data['projects-config'] -%}
+{%- assign projects_taxonomy = site.data['projects-taxonomy'] -%}
+{%- assign lang = include.lang | default: page.lang | default: site.lang | slice: 0, 2 -%}
+
+<div
+  id="projects-app"
+  class="projects-app"
+  data-language="{{ lang }}"
+>
+  <script type="application/json" id="projects-data">
+    {{ projects_data | jsonify }}
+  </script>
+
+  <script type="application/json" id="projects-config">
+    {{ projects_config | jsonify }}
+  </script>
+
+  <script type="application/json" id="projects-taxonomy">
+    {{ projects_taxonomy | jsonify }}
+  </script>
+
+  <div class="projects-loading" role="status">
+    {% if lang == "en" %}
+      Loading projects...
+    {% else %}
+      Caricamento progetti...
+    {% endif %}
+  </div>
+</div>
+
+<script src="{{ '/assets/js/projects.js' | relative_url }}" defer></script>

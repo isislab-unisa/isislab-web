@@ -1,0 +1,155 @@
+
+schema_version: 2
+
+funding_families:
+  - id: european_research
+    label:
+      it: "Finanziamenti da bandi europei e internazionali/esteri"
+      en: "Funding from European and international/foreign calls"
+    color: "#2563EB"
+
+  - id: european_training
+    label:
+      it: "Programmi di formazione da bandi europei e internazionali/esteri"
+      en: "Training programmes funded by European and international/foreign calls"
+    color: "#0F766E"
+
+  - id: national_public
+    label:
+      it: "Finanziamenti da bandi nazionali Ministeriali ed altri EEPP"
+      en: "Funding from national ministerial calls and other public entities"
+    color: "#7C3AED"
+
+  - id: regional_local
+    label:
+      it: "Finanziamenti da bandi regionali, comunali ed enti locali"
+      en: "Funding from regional, municipal and local authority calls"
+    color: "#D97706"
+
+  - id: university
+    label:
+      it: "Fondi dell'ateneo"
+      en: "University funds"
+    color: "#0891B2"
+
+  - id: italian_private
+    label:
+      it: "Finanziamenti da privati italiani"
+      en: "Funding from Italian private entities"
+    color: "#BE185D"
+
+  - id: other_research
+    label:
+      it: "Finanziamenti da altre attività di ricerca"
+      en: "Funding from other research activities"
+    color: "#64748B"
+
+# Campi del file projects.yml
+funding_field: "Tipo di finanziamento (normalizzato)"
+program_field: "Programma"
+status_field: "Stato"
+title_field: "Titolo / Programma"
+logo_field: "logos"
+
+# Campi utilizzati dalla ricerca testuale
+search_fields:
+  - "Titolo"
+  - "Acronimo"
+  - "keywords"
+
+# Filtri disponibili nella pagina
+filters:
+  - id: funding_family
+    field: "Tipo di finanziamento (normalizzato)"
+    type: select
+    label:
+      it: "Famiglia di finanziamento"
+      en: "Funding family"
+
+  - id: program
+    field: "Programma"
+    type: select
+    dynamic_values: true
+    omit_empty: true
+    label:
+      it: "Programma"
+      en: "Programme"
+
+  - id: status
+    field: "Stato"
+    type: select
+    dynamic_values: true
+    omit_empty: true
+    label:
+      it: "Stato"
+      en: "Status"
+
+  - id: thematic_area
+    source: "projects-taxonomy.yml"
+    field: "project_assignments"
+    type: multi_select
+    dynamic_values: true
+    omit_when_unassigned: true
+    label:
+      it: "Area tematica"
+      en: "Thematic area"
+
+# Testi dell'interfaccia nelle due lingue
+interface:
+  it:
+    title: "Progetti"
+    search: "Cerca un progetto"
+    year: "Anno"
+    all_years: "Tutti gli anni"
+    reset_filters: "Azzera filtri"
+    search_placeholder: "Cerca un progetto..."
+    all_families: "Tutte le famiglie"
+    all_programmes: "Tutti i programmi"
+    all_statuses: "Tutti gli stati"
+    all_areas: "Tutte le aree"
+    results_singular: "progetto"
+    results_plural: "progetti"
+    open_details: "Scopri il progetto"
+    back_to_list: "Torna ai progetti"
+    no_results: "Nessun progetto corrisponde ai criteri selezionati."
+    period: "Periodo"
+    responsible: "Responsabile"
+    role: "Ruolo ISISLab"
+    programme: "Programma"
+    funder: "Finanziatore"
+    amount: "Importo"
+    description: "Descrizione"
+    partners: "Partners"
+    links: "Link e risorse"
+    status: "Stato"
+    funding_family: "Tipo di finanziamento"
+    thematic_area: "Temi"
+
+  en:
+    title: "Projects"
+    search: "Search a project"
+    year: "Year"
+    all_years: "All years"
+    reset_filters: "Reset filters"
+    search_placeholder: "Search projects..."
+    all_families: "All funding families"
+    all_programmes: "All programmes"
+    all_statuses: "All statuses"
+    all_areas: "All areas"
+    results_singular: "project"
+    results_plural: "projects"
+    open_details: "View project"
+    back_to_list: "Back to projects"
+    no_results: "No projects match the selected criteria."
+    period: "Period"
+    responsible: "Responsible person"
+    role: "ISISLab role"
+    programme: "Programme"
+    funder: "Funder"
+    amount: "Funding"
+    description: "Description"
+    partners: "Partners"
+    links: "Links and resources"
+    status: "Status"
+    funding_family: "Funding type"
+    thematic_area: "Topics"

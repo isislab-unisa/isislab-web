@@ -1,0 +1,420 @@
+
+/* =========================================================
+   ISISLab Projects
+   Filters, project cards and detail view
+   ========================================================= */
+
+.projects-app {
+  --projects-primary: #17365d;
+  --projects-border: #e2e8f0;
+  --projects-background: #f8fafc;
+  --projects-text: #263445;
+  --projects-muted: #64748b;
+
+  color: var(--projects-text);
+  width: 100%;
+}
+
+/* Filters */
+
+.projects-filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.projects-search,
+.projects-filter {
+  display: block;
+  min-width: 0;
+}
+
+.projects-search input,
+.projects-filter select {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 13px;
+  border: 1px solid var(--projects-border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--projects-text);
+  font: inherit;
+}
+
+.projects-search input:focus,
+.projects-filter select:focus {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+  border-color: #2563eb;
+}
+
+/* Results */
+
+.projects-count {
+  margin: 0 0 18px;
+  color: var(--projects-muted);
+  font-size: 0.95rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Raggruppamento dei progetti per anno */
+
+.projects-year-group {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.projects-year-title {
+  margin: 0;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--projects-border);
+  color: var(--projects-text);
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+.projects-year-group .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Project cards */
+
+.project-card {
+  --program-color: #64748b;
+
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid #d8e0e6;
+  border-left: 6px solid var(--program-color);
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 2px 7px rgb(15 23 42 / 5%);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgb(15 23 42 / 10%);
+}
+
+.project-card-link {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  padding: 1.2rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-card-link:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-card-link:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+/* Loghi nella parte alta */
+
+.project-card-logos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  width: 100%;
+  min-height: 190px;
+  margin-bottom: 12px;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+/* Loghi dei partner */
+
+.project-card-partners {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+  gap: 10px 16px;
+  width: 100%;
+}
+
+.project-card-partners img {
+  display: block;
+  width: 100%;
+  max-width: 190px;
+  height: 75px;
+  min-width: 0;
+  object-fit: contain;
+  object-position: center;
+}
+
+.project-card-partners img:only-child {
+  grid-column: 1 / -1;
+  max-width: 230px;
+  height: 85px;
+}
+
+/* Logo principale del progetto */
+
+.project-card-main-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100px;
+}
+
+.project-card-main-logo img {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: 110px;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Contenuto centrale */
+
+.project-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.project-card-title {
+  width: 100%;
+  margin: 12px 0 18px;
+  color: var(--projects-primary);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+}
+
+/* Programme */
+
+.project-tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: .2rem 0 .8rem;
+}
+
+.project-tag {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: .32rem .65rem;
+  border: 1px solid #d4dbe2;
+  border-radius: 999px;
+  font-size: .84rem;
+  line-height: 1.25;
+}
+
+.project-program {
+  border-color: var(--program-color, #64748b);
+  color: var(--program-color, #64748b);
+  font-weight: 700;
+}
+
+/* Richiamo finale */
+
+.project-card-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: auto;
+  padding-top: 1.2rem;
+  color: #64748b;
+  font-size: .88rem;
+}
+
+.project-read-more {
+  color: #24547a;
+  font-weight: 650;
+}
+
+.project-detail-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 9px 16px;
+  border: 1px solid var(--projects-primary);
+  border-radius: 7px;
+  background: var(--projects-primary);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+
+.project-detail-back:hover {
+  background: #244b78;
+}
+
+.project-detail-back:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+/* Empty results */
+
+.projects-no-results {
+  grid-column: 1 / -1;
+  padding: 28px;
+  border: 1px dashed var(--projects-border);
+  border-radius: 8px;
+  background: var(--projects-background);
+  color: var(--projects-muted);
+  text-align: center;
+}
+
+/* Detail */
+
+.project-detail {
+  margin-top: 36px;
+  padding: 28px;
+  border: 1px solid var(--projects-border);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgb(15 23 42 / 6%);
+}
+
+.project-detail[hidden] {
+  display: none;
+}
+
+.project-detail-back {
+  margin-bottom: 22px;
+}
+
+.project-detail-title {
+  margin: 0 0 24px;
+  color: var(--projects-primary);
+  font-size: 1.7rem;
+  line-height: 1.3;
+}
+
+.project-detail-field {
+  display: grid;
+  grid-template-columns: minmax(150px, 220px) 1fr;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--projects-border);
+  line-height: 1.55;
+}
+
+.project-detail-field strong {
+  color: var(--projects-primary);
+}
+
+.project-detail-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.project-detail-logos img {
+  display: block;
+  max-width: 180px;
+  max-height: 100px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.project-detail-links,
+.project-detail-areas {
+  margin-top: 24px;
+}
+
+.project-detail-links h3,
+.project-detail-areas h3 {
+  margin-bottom: 12px;
+  color: var(--projects-primary);
+  font-size: 1.1rem;
+}
+
+.project-detail-links a {
+  display: block;
+  width: fit-content;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.project-detail-area {
+  display: inline-block;
+  margin: 0 8px 8px 0;
+  padding: 6px 11px;
+  border-radius: 20px;
+  background: var(--projects-background);
+  color: var(--projects-text);
+  font-size: 0.88rem;
+}
+
+/* Loading */
+
+.projects-loading {
+  padding: 24px;
+  color: var(--projects-muted);
+  text-align: center;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .projects-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .projects-grid,
+  .projects-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 18px;
+  }
+
+  .project-detail {
+    padding: 18px;
+  }
+
+  .project-detail-field {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .project-detail-title {
+    font-size: 1.4rem;
+  }
+}

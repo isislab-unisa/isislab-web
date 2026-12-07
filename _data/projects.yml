@@ -1,0 +1,2144 @@
+schema_version: 3
+source: Pasted text(20261201-210349).txt
+source_columns:
+- Loghi
+- Responsabile
+- Ruolo
+- Titolo
+- Acronimo
+- Descrizione
+- keywords
+- Periodo
+- Inizio
+- Fine
+- Proroga
+- Stato
+- Programme
+- Tipo di finanziamento
+- Finanziatore
+- Importo (euro)
+- Programme Details
+- Partner
+- Link
+projects:
+- id: crescendo-carbon-reducing-energy-efficient-sustainable-computing-environments
+  source_row:
+  Responsabile:
+    it: Biagio Cosenza
+    en: Biagio Cosenza
+  Ruolo:
+    it: Coordinatore nazionale
+    en: National Coordinator
+  Titolo:
+    it: CRESCENDO – Carbon-Reducing, Energy-Efficient, Sustainable Computing ENvironments for Datacentre Operations
+    en: CRESCENDO – Carbon-Reducing, Energy-Efficient, Sustainable Computing ENvironments for Datacentre Operations
+  Acronimo:
+    it: CRESCENDO
+    en: CRESCENDO
+  Descrizione:
+    it: >
+      Il progetto CRESCENDO, finanziato nell'ambito della linea PRIN HYBRID
+      2026, mira a sviluppare un approccio integrato alla sostenibilità dei
+      data center dedicati al calcolo ad alte prestazioni (HPC) e
+      all'intelligenza artificiale (IA). La ricerca si concentra
+      sull'efficienza energetica, sull'impatto delle infrastrutture digitali
+      e sulle loro ricadute ambientali, economiche e sociali. Attraverso lo
+      sviluppo di modelli, strumenti aperti e un digital twin multilivello
+      (gemello digitale), il progetto intende individuare soluzioni per
+      ridurre i consumi energetici e le emissioni di carbonio, contribuendo
+      a una transizione digitale più sostenibile senza compromettere le
+      prestazioni di calcolo. Il coordinamento nazionale è affidato a
+      Biagio Cosenza (Università di Salerno).
+    en: >
+      The CRESCENDO project, funded under the PRIN HYBRID 2026 programme,
+      aims to develop an integrated approach to the sustainability of data
+      centres dedicated to high-performance computing (HPC) and artificial
+      intelligence (AI). The research focuses on energy efficiency, the
+      impact of digital infrastructures, and their environmental, economic,
+      and social implications. Through the development of models, open
+      tools, and a multi-level digital twin, the project aims to identify
+      solutions to reduce energy consumption and carbon emissions,
+      contributing to a more sustainable digital transition without
+      compromising computing performance.
+  keywords:
+    it: Data center, HPC, Intelligenza artificiale, Efficienza energetica, Sostenibilità digitale
+    en: Data centres, HPC, Artificial intelligence, Energy efficiency, Digital sustainability
+  Periodo:
+    it: '2027'
+    en: '2027'
+  Inizio:
+    it: '2/01/2027'
+    en: '2/01/2027'
+  Fine:
+    it: ''
+    en: ''
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: ''
+    en: ''
+  Programme:
+    it: PRIN HYBRID 2026
+    en: PRIN HYBRID 2026
+  Tipo di finanziamento:
+    it: ''
+    en: ''
+  Finanziatore:
+    it: Ministero dell'Università e della Ricerca (MUR)
+    en: Italian Ministry of University and Research (MUR)
+  Importo (euro):
+    it: ''
+    en: ''
+  Programme Details:
+    it: Bando PRIN HYBRID 2026
+    en: PRIN HYBRID 2026 call
+  Partner:
+    it: Università degli Studi di Salerno | Università degli Studi di Padova | Università di Trento | Politecnico di Milano | Area Science Park Triest
+    en: University of Salerno | University of Padua | University of Trento | Politecnico di Milano | Area Science Park Trieste
+  Link:
+    it: []
+    en: [] 
+  logos:
+    progetto: ''
+    partner:
+      - /assets/media/d4338e80706013-mur-logo.png
+      - /assets/media/44583057a10036-italy-1.png
+
+- id: seagrow-edl-designing-and-scaling-operational-pathways-to-the-european-degree-label
+  source_row: 2
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Participant
+    en: Participant
+  Titolo:
+    it: SEAGROW-EDL - Designing and Scaling Operational Pathways to the European Degree Label
+    en: SEAGROW-EDL - Designing and Scaling Operational Pathways to the European Degree Label
+  Acronimo:
+    it: 'SEAGROW-EDL'
+    en: 'SEAGROW-EDL'
+  Descrizione:
+    it: 'SEAGROW-EDL - Designing and scaling operational pathways to the European Degree Label from Joint Bachelor and Master Programmes accredited under the European Approach (Proposal number: 101335706).SEAGROW-EDL affronta il divario tra le ambizioni politiche europee e le realtà amministrative con cui devono confrontarsi gli istituti di istruzione superiore. Il progetto mira a progettare, convalidare e diffondere percorsi operativi che consentano alle università e alle agenzie di garanzia della qualità di implementare l’European Degree Label (EDL) attraverso programmi congiunti accreditati nell’ambito dell’Approccio Europeo.A tal fine, il progetto persegue tre obiettivi principali: stabilire un quadro comune di convergenza politica e giuridica basato sulla mappatura di nove giurisdizioni nazionali; co-progettare e convalidare un kit di strumenti di accreditamento EDL trasferibile; e rafforzare la preparazione istituzionale e l’adozione a livello europeo attraverso strumenti digitali
+      di autovalutazione e un dialogo politico strutturato. La metodologia utilizza le alleanze SEA-EU e NEOLAiA come laboratori di implementazione, combinando l’analisi retrospettiva di lauree congiunte già consolidate con lo sviluppo in tempo reale di nuovi programmi per garantire la solidità e la trasferibilità degli strumenti. Un processo iterativo di co-progettazione che coinvolge dodici istituti di istruzione superiore e cinque agenzie nazionali di garanzia della qualità (A3ES, ASHE, ACCUA, PKA e ARACIS) guiderà lo sviluppo del kit di strumenti, con una prima versione consegnata al mese 18 e una versione finale convalidata al mese 23. In linea con le priorità dell’iniziativa «Erasmus+ Forward-Looking» e con la tabella di marcia 2026–2028 per il Marchio di Qualità Europeo dei Titoli di Studio, il progetto contribuisce a ridurre la frammentazione normativa e fornisce modelli operativi convalidati secondo i principi della Scienza Aperta, con risultati resi disponibili apertamente tramite
+      archivi digitali. Trasformando la sperimentazione basata sulle alleanze in un modello di riferimento europeo scalabile, SEAGROW-EDL sostiene la libera circolazione della conoscenza e rafforza l’integrazione e la competitività dello Spazio Europeo dell’Istruzione Superiore.'
+    en: 'SEAGROW-EDL (Designing and Scaling Operational Pathways to the European Degree Label) addresses the gap between European policy ambition and the administrative realities faced by higher education institutions. The project aims to design, validate, and scale operational pathways that enable universities and quality assurance agencies to implement the European Degree Label (EDL) through joint programmes accredited under the European Approach.  To achieve this, the project pursues three main objectives: establishing a shared policy and legal convergence framework based on the mapping of nine national jurisdictions; co-designing and validating a transferable EDL Accreditation Toolkit; and strengthening institutional readiness and European uptake through digital self-assessment tools and structured policy dialogue. The methodology uses the SEA-EU and NEOLAiA alliances as implementation laboratories, combining retrospective analysis of established joint degrees with the real-time development
+      of new programmes to ensure the robustness and transferability of the tools. An iterative co-design process involving twelve higher education institutions and five national quality assurance agencies (A3ES, ASHE, ACCUA, PKA, and ARACIS) will guide the development of the toolkit, with a first version delivered at month 18 and a final validated version at month 23. Aligned with the priorities of the Erasmus+ Forward-Looking initiative and the 2026–2028 roadmap for the European Degree Label, the project contributes to reducing regulatory fragmentation and provides validated operational blueprints under Open Science principles, with results made openly available through repositories. By transforming alliance-based experimentation into a scalable European reference model, SEAGROW-EDL supports the free circulation of knowledge and strengthens the integration and competitiveness of the European Higher Education Area.'
+  keywords:
+    it: European degree label, QA Agencies, Alliances
+    en: European degree label, QA Agencies, Alliances
+  Periodo:
+    it: Novembre 2026 - Novembre 2028
+    en: November 2026 - November 2028
+  Inizio:
+    it: 01/11/2026
+    en: 01/11/2026
+  Fine:
+    it: 31/10/2028
+    en: 31/10/2028
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: In corso
+    en: Ongoing
+  Programme:
+    it: Erasmus+
+    en: Erasmus+
+  Tipo di finanziamento:
+    it: Programmi di formazione da bandi europei e internazionali/esteri
+    en: Training programmes funded by European and international/foreign calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: 800.000,00
+    en: 800.000,00
+  Programme Details:
+    it: 'Programma Erasmus+, Call: ERASMUS-EDU-2025-PI-FORWARD-HE (Partnerships for Innovation: Forward-Looking Projects - Higher Education), Topic: ERASMUS-EDU-2025-PI-FORWARD-HE-EDPP, Type of Action: ERASMUS-LS (ERASMUS Lump Sum Grants)'
+    en: 'Programma Erasmus+, Call: ERASMUS-EDU-2025-PI-FORWARD-HE (Partnerships for Innovation: Forward-Looking Projects - Higher Education), Topic: ERASMUS-EDU-2025-PI-FORWARD-HE-EDPP, Type of Action: ERASMUS-LS (ERASMUS Lump Sum Grants)'
+  Partner:
+    it: UNIVERSIDAD DE CADIZ, Spain | NORD UNIVERSITET, Norway | UNIVERSIDADE DO ALGARVE, Portugal | UNIWERSYTET GDANSKI, Poland | SVEUCILISTE U SPLITU, Croatia | UNIVERSIDAD DE JAEN, Spain | UNIVERSITA DEGLI STUDI DI SALERNO, Italy | EDEX - EDUCATIONAL EXCELLENCE CORPORATION LIMITED, Cyprus | UNIVERSITAET BIELEFELD, Germany | AGENCIA DE AVALIACAO E ACREDITACAO DO ENSINO SUPERIOR, Portugal | AGENCIJA ZA ZNANOST I VISOKO OBRAZOVANJE, Croatia | CHRISTIAN-ALBRECHTS-UNIVERSITAET ZU KIEL, Germany | OREBRO UNIVERSITY, Sweden | SIAULIU VALSTYBINE KOLEGIJA, Lithuania | Agencia para la Calidad Científica y Universitaria de Andalucía (ACCUA), Spain | AGENTIA ROMANA DE ASIGURARE A CALITATII IN INVATAMANTUL SUPERIOR ARACIS, Romania | UNIVERSITATEA STEFAN CEL MARE DIN SUCEAVA, Romania | UNIVERSITE DE TOURS, France | BIURO POLSKIEJ KOMISJI AKREDYTACYJNEJ, Poland
+    en: UNIVERSIDAD DE CADIZ, Spain | NORD UNIVERSITET, Norway | UNIVERSIDADE DO ALGARVE, Portugal | UNIWERSYTET GDANSKI, Poland | SVEUCILISTE U SPLITU, Croatia | UNIVERSIDAD DE JAEN, Spain | UNIVERSITA DEGLI STUDI DI SALERNO, Italy | EDEX - EDUCATIONAL EXCELLENCE CORPORATION LIMITED, Cyprus | UNIVERSITAET BIELEFELD, Germany | AGENCIA DE AVALIACAO E ACREDITACAO DO ENSINO SUPERIOR, Portugal | AGENCIJA ZA ZNANOST I VISOKO OBRAZOVANJE, Croatia | CHRISTIAN-ALBRECHTS-UNIVERSITAET ZU KIEL, Germany | OREBRO UNIVERSITY, Sweden | SIAULIU VALSTYBINE KOLEGIJA, Lithuania | Agencia para la Calidad Científica y Universitaria de Andalucía (ACCUA), Spain | AGENTIA ROMANA DE ASIGURARE A CALITATII IN INVATAMANTUL SUPERIOR ARACIS, Romania | UNIVERSITATEA STEFAN CEL MARE DIN SUCEAVA, Romania | UNIVERSITE DE TOURS, France | BIURO POLSKIEJ KOMISJI AKREDYTACYJNEJ, Poland
+  Link:
+    it:
+      - label: Progetto EU
+        url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/43353764/101335706/ERASMUS2027
+    en:
+      - label: EU funded project
+        url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/43353764/101335706/ERASMUS2027
+
+  logos:
+    progetto:
+    partner:
+      #- /assets/media/Erasmus_Logo-768x220.png
+      - /assets/media/EN_co_fundedvertical_RGB_Monochrome.png
+
+- id: agentic-data-centric-framework-for-open-data-knowledge-graph-based-integration-reasoning-and-end-user-querying
+  source_row: 3
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Pellegrino Maria Angela
+    en: Pellegrino Maria Angela
+  Ruolo:
+    it: ''
+    en: ''
+  Titolo:
+    it: 'Exploring semantic web technologies to detect fake news and mitigate misinformation'
+    en: 'Exploring semantic web technologies to detect fake news and mitigate misinformation'
+  Acronimo:
+    it: ''
+    en: ''
+  keywords:
+    it: ''
+    en: ''
+  Importo (euro):
+    it: '1.549,37'
+    en: '1,549.37'
+  Periodo:
+    it: '4 luglio 2023 - 3 luglio 2024'
+    en: '4 July 2023 - 3 July 2024'
+  logos:
+    progetto: ''
+    partner:
+      - /assets/media/LogoUnisa.jpeg
+      - /assets/media/44583057a10036-italy-1.png
+    # keywords:
+  #   it: ''
+  #   en: ''
+  # Periodo:
+  #   it:
+  #   en:
+  # Inizio:
+  #   it: 01/01/2027
+  #   en: 01/01/2027
+  # Fine:
+  #   it: 31/12/2028
+  #   en: 31/12/2028
+  # Proroga:
+  #   it: ''
+  #   en: ''
+  # Stato:
+  #   it: In corso
+  #   en: Ongoing
+  # Programme:
+  #   it: Bando Galileo 2027
+  #   en: Galileo 2027 Call
+  # Tipo di finanziamento:
+  #   it: Finanziamenti da bandi europei e internazionali/esteri
+  #   en: Funding from European and international/foreign calls
+  # Finanziatore:
+  #   it: ''
+  #   en: ''
+  # Importo (euro):
+  #   it: "€7.000 per viaggi e mobilità"
+  #   en: "€7,000 for travel and mobility"
+  # Programme Details:
+  #   it: 'Il Bando Galileo 2027: Erogazione di finanziamenti a supporto di progetti di ricerca binazionali tra Italia e Francia, sostiene la mobilità di gruppi di ricerca per un periodo di due anni, dal 1° gennaio 2027 al 31 dicembre 2028.'
+  #   en: 'Il Bando Galileo 2027: Erogazione di finanziamenti a supporto di progetti di ricerca binazionali tra Italia e Francia, sostiene la mobilità di gruppi di ricerca per un periodo di due anni, dal 1° gennaio 2027 al 31 dicembre 2028.'
+  # Partner:
+  #   it: '2 NEOLAiA partners: Università degli Studi di Salerno – Italy – OID E10209127 (co-leader); Université de Tours – France – OID E10208858 (co-leader)'
+  #   en: '2 NEOLAiA partners: Università degli Studi di Salerno – Italy – OID E10209127 (co-leader); Université de Tours – France – OID E10208858 (co-leader)'
+  # Link:
+  #   it:
+  #     - label: Bando Galileo 2027
+  #       url: https://www.universite-franco-italienne.org/menu-principal/bandi/programma-galileo/bando-2027/
+  # logos: []
+
+- id: algorithms-methods-and-tools-for-sparse-social-graphs
+  source_row: 4
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Cordasco Gennaro
+    en: Cordasco Gennaro
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: Algorithms, methods, and tools for sparse social graphs
+    en: Algorithms, methods, and tools for sparse social graphs
+  Acronimo:
+    it: 'Algorithms, Methods, and Tools for Sparse Social Graphs)'
+    en: 'Algorithms, Methods, and Tools for Sparse Social Graphs)'
+  Descrizione:
+    it: ''
+    en: ''
+  keywords:
+    it: ''
+    en: ''
+  Periodo:
+    it: 5 Aprile 2025 - 14 Aprile 2027
+    en: 5 April 2025 - 14 April 2027
+  Inizio:
+    it: 05/04/2025
+    en: 05/04/2025
+  Fine:
+    it: 14/04/2027
+    en: 14/04/2027
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: In corso
+    en: Ongoing
+  Programme:
+    it: Fondi dell'ateneo
+    en: University funds
+  Tipo di finanziamento:
+    it: Fondi dell'ateneo
+    en: University funds
+  Finanziatore:
+    it: Università degli Studi di Salerno
+    en: Università degli Studi di Salerno
+  Importo (euro):
+    it: 1.549,37
+    en: 1.549,37
+  Programme Details:
+    it: ''
+    en: ''
+  Partner:
+    it: ''
+    en: ''
+  Link:
+    it: ''
+    en: ''
+  logos:
+    progetto: 
+    partner:
+      - /assets/media/LogoUnisa.jpeg
+      - /assets/media/44583057a10036-italy-1.png
+  
+
+- id: attivita-di-ricerca-in-high-performance-computing-innovative-ai-fini-dellottimizzazione-e-programmazione-di-codici-paralleli-su-architetture-di-supercalcolo-eterogenee-per-applicazioni-di-interesse-industriale
+  source_row: 5
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Cosenza Biagio
+    en: Cosenza Biagio
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: High performance computing innovative, ai fini dell’ottimizzazione e programmazione di codici paralleli su architetture di supercalcolo eterogenee per applicazioni di interesse industriale.
+    en: High performance computing innovative, ai fini dell’ottimizzazione e programmazione di codici paralleli su architetture di supercalcolo eterogenee per applicazioni di interesse industriale.
+  Acronimo:
+    it: 'Attività di ricerca in high performance computing innovative'
+    en: 'Innovative High Performance Computing Research Activities'
+  Descrizione:
+    it: 'Attività di ricerca in high performance computing innovative, ai fini dell’ottimizzazione e programmazione di codici paralleli su architetture di supercalcolo eterogenee per applicazioni di interesse industriale.'
+    en: 'Research activities in innovative high-performance computing, aimed at the optimization and programming of parallel codes on heterogeneous supercomputing architectures for industrial applications.'
+  keywords:
+    it: ''
+    en: ''
+  Periodo:
+    it: 2 Aprile 2024 - 31 Dicembre 2025
+    en: 2 April 2024 - 31 December 2025
+  Inizio:
+    it: 02/04/2024
+    en: 02/04/2024
+  Fine:
+    it: 31/12/2025
+    en: 31/12/2025
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Finanziamenti da privati italiani
+    en: Funding from Italian private entities
+  Tipo di finanziamento:
+    it: Finanziamenti da privati italiani
+    en: Funding from Italian private entities
+  Finanziatore:
+    it: Leonardo S.p.A.
+    en: Leonardo S.p.A.
+  Importo (euro):
+    it: 6,000
+    en: 6,000
+  Programme Details:
+    it: ''
+    en: ''
+  Partner:
+    it: ''
+    en: ''
+  Link:
+    it: ''
+    en: ''
+  logos:
+    progetto: 
+    partner:
+      - /assets/media/44583057a10036-italy-1.png
+  
+
+
+- id: ligate-ligand-generator-and-portable-drug-discovery-platform-at-exascal
+  source_row: 6
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Scarano Vittorio,  Biagio Cosenza
+    en: Scarano Vittorio,  Biagio Cosenza
+  Ruolo:
+    it: Coordinatore Progetto, Responsabile scientifico
+    en: Project Coordinator, Scientific Lead
+  Titolo:
+    it: LIGATE LIgand Generator and portable drug discovery platform AT Exascal
+    en: LIGATE LIgand Generator and portable drug discovery platform AT Exascal
+  Acronimo:
+    it: 'LIGATE'
+    en: 'LIGATE'
+  Descrizione:
+    it: La rivoluzione digitale sta avendo un forte impatto nell'industria farmaceutica e sull'intero sistema sanitario. L'implementazione di simulazioni su scala estrema nel processo di progettazione e sviluppo del farmaco offre un'eccellente opportunità per ridurre il rischio di investimenti e ridurre il time-to-patient. In LIGATE, puntiamo ad integrare e co-progettare soluzioni CADD (Computer-Aided Drug Design) che sfruttano i supercomputer Exascale, con l'obiettivo di supportare la scoperta di un nuovi trattamenti per combattere le infezioni da virus e batteri resistenti ai farmaci. L'Università di Salerno contribuisce accelerando le soluzioni CADD su architetture eterogenee parallele dotate di acceleratori, e ottimizzate pe runa maggiore scalabilità su supercomputer HPC di larga scala attraverso modelli di programmazione e sistemi runtime moderni. (https://www.ligateproject.eu/ ; https://cordis.europa.eu/project/id/956137 )
+    en: The digital revolution is having a dramatic impact on the pharmaceutical industry and the entire healthcare system. The implementation of machine learning, extreme scale computer simulations, and big data analytics in the drug design and development process offer an excellent opportunity to lower the risk of investment and reduce the time-to-patent and time-to-patient. The EU-funded LIGATE initiative aims to integrate available computer-aided drug design solutions, exploiting today’s high-end supercomputers and tomorrow’s exascale resources. The generated workflow will help overcome existing bottlenecks and support the discovery of novel treatments against ongoing threats such as viruses and multidrug-resistant bacteria. Faster drug development will enable the pharmaceutical field to respond promptly to worldwide health crises, such as the COVID-19 pandemic.
+  keywords:
+    it: electronic engineering  computer hardware  supercomputers
+    en: electronic engineering  computer hardware  supercomputers
+  Periodo:
+    it: 1 Gennaio 2021 - 31 Dicembre 2024
+    en: 1 January 2021 - 31 December 2024
+  Inizio:
+    it: 01/01/2021
+    en: 01/01/2021
+  Fine:
+    it: 31/12/2024
+    en: 31/12/2024
+  Proroga:
+    it: 31/12/2024
+    en: 31/12/2024
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Finanziamenti da bandi europei e internazionali/esteri
+    en: Funding from European and international/foreign calls
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi europei e internazionali/esteri
+    en: Funding from European and international/foreign calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: 463.750,00
+    en: 463.750,00
+  Programme Details:
+    it: Horizon 2020, EuroHPC Joint Undertaking – Innovation Action (Grant Agreement n. 956137)
+    en: Horizon 2020, EuroHPC Joint Undertaking – Innovation Action (Grant Agreement n. 956137)
+  Partner:
+    it: Dompe Farmaceutici Spa, Italy (Coordinator)Politecnico di Milano | ItalyCineca Consorzio Interuniversitario | ItalyKungliga Tekniska Hoegskolan (KTH Royal Institute of Technology) | SwedenUniversita Degli Studi Di Salerno | ItalyUniversitaet Innsbruck | AustriaE4 Computer Engineering Spa | ItalyChelonia Sa | SwitzerlandTofmotion Gmbh | AustriaVsb - Technical University Of Ostrava | CzechiaUniversitat Basel | SwitzerlandPh3 Gmbh, Austria
+    en: Dompe Farmaceutici Spa, Italy (Coordinator)Politecnico di Milano | ItalyCineca Consorzio Interuniversitario | ItalyKungliga Tekniska Hoegskolan (KTH Royal Institute of Technology) | SwedenUniversita Degli Studi Di Salerno | ItalyUniversitaet Innsbruck | AustriaE4 Computer Engineering Spa | ItalyChelonia Sa | SwitzerlandTofmotion Gmbh | AustriaVsb - Technical University Of Ostrava | CzechiaUniversitat Basel | SwitzerlandPh3 Gmbh, Austria
+  Link:
+    it:
+      - label: Progetto CORDIS
+        url: https://cordis.europa.eu/project/id/956137
+      - label: Sito web del progetto
+        url: https://www.ligateproject.eu/
+    en:
+      - label: CORDIS funded project
+        url: https://cordis.europa.eu/project/id/956137
+      - label: Project website
+        url: https://www.ligateproject.eu/
+  logos:
+    progetto: /assets/media/024643a1a4d99e-ligate-logo-def-2-204x94-1.png
+    partner:
+      - /assets/media/053d8f43069b88-logo-h2020.jpg
+    
+
+- id: exploring-semantic-web-technologies-to-detect-fake-news-and-mitigate-misinformation
+  source_row: 7
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Pellegrino Maria Angela
+    en: Pellegrino Maria Angela
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: Exploring semantic web technologies to detect fake news and mitigate misinformation
+    en: Exploring semantic web technologies to detect fake news and mitigate misinformation
+  Acronimo:
+    it: 'Semantic web technologies'
+    en: 'Semantic web technologies'
+  Descrizione:
+    it: ''
+    en: ''
+  keywords:
+    it: ''
+    en: ''
+  Periodo:
+    it: 4 Luglio 2023 - 3 Luglio 2024
+    en: 4 July 2023 - 3 July 2024
+  Inizio:
+    it: 04/07/2023
+    en: 04/07/2023
+  Fine:
+    it: 03/07/2024
+    en: 03/07/2024
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Fondi dell'ateneo
+    en: University funds
+  Tipo di finanziamento:
+    it: Fondi dell'ateneo
+    en: University funds
+  Finanziatore:
+    it: Università degli Studi di Salerno
+    en: Università degli Studi di Salerno
+  Importo (euro):
+    it: 1.549,37
+    en: 1.549,37
+  Programme Details:
+    it: ''
+    en: ''
+  Partner:
+    it: ''
+    en: ''
+  Link:
+    it: ''
+    en: ''
+  logos:
+    progetto: 
+    partner:
+      - /assets/media/LogoUnisa.jpeg
+      - /assets/media/44583057a10036-italy-1.png
+
+- id: progettazione-e-sviluppo-di-sistemi-software-real-time-affidabili-per-l-analisi-e-l-insegnamento-di-sistemi-complessii
+  source_row: 8
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Spagnuolo Carmine
+    en: Spagnuolo Carmine
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: Progettazione e sviluppo di sistemi software real-time affidabili per l'analisi e l'insegnamento di sistemi complessi
+    en: Progettazione e sviluppo di sistemi software real-time affidabili per l'analisi e l'insegnamento di sistemi complessi
+  Acronimo:
+    it: 'Sistemi complessi real-time'
+    en: 'Real-time complex systems'
+  Descrizione:
+    it: ''
+    en: ''
+  keywords:
+    it: ''
+    en: ''
+  Periodo:
+    it: 14 Febbraio 2022 - 13 Febbraio 2024
+    en: 14 February 2022 - 13 February 2024
+  Inizio:
+    it: 14/02/2022
+    en: 14/02/2022
+  Fine:
+    it: 13/02/2024
+    en: 13/02/2024
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Fondi dell'ateneo
+    en: University funds
+  Tipo di finanziamento:
+    it: Fondi dell'ateneo
+    en: University funds
+  Finanziatore:
+    it: Università degli Studi di Salerno
+    en: Università degli Studi di Salerno
+  Importo (euro):
+    it: 1.549,37
+    en: 1.549,37
+  Programme Details:
+    it: ''
+    en: ''
+  Partner:
+    it: ''
+    en: ''
+  Link:
+    it: ''
+    en: ''
+  logos:
+    progetto: 
+    partner:
+      - /assets/media/LogoUnisa.jpeg
+      - /assets/media/44583057a10036-italy-1.png
+
+- id: progetto-erasmus-coltrane-agreement-number-2020-1-at01-ka203-078070
+  source_row: 9
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Partner
+    en: Partner
+  Titolo:
+    it: 'COLTRANE - Collaborative Cybersecurity Awareness Learning'
+    en: 'COLTRANE- Collaborative Cybersecurity Awareness Learning'
+  Acronimo:
+    it: 'COLTRANE'
+    en: 'COLTRANE'
+  Descrizione:
+    it: COLTRANE mira a migliorare l'educazione alla consapevolezza sulla sicurezza informatica (Cyber Security Awareness) presso gli istituti di istruzione superiore in Europa. L'obiettivo di COLTRANE è creare, in tutta Europa, una community di educatori per la cyber security awareness, fornendo un ambiente collaborativo con strumenti e metodologie e inoltre, sviluppando una pratica, per condividere, sia risorse di apprendimento che buone pratiche.Gli obiettivi principali del progetto COLTRANE sono:- Sviluppo di una metodologia per l'educazione alla cybersecurity presso istituti di istruzione superiore.- Modernizzazione e razionalizzazione dell'istruzione in materia di cybersecurity in tutta Europa attraverso lo sviluppo di concetti educativi innovativi e metodologie di insegnamento e apprendimento.- Sviluppo di un concetto educativo per la cybersecurity awareness volto a promuovere un cambiamento di paradigma, dalla percezione della sicurezza informatica come problema tecnico alla sua
+      comprensione come questione sociale e organizzativa collettiva, in cui ogni dipendente e cittadino può contribuire al miglioramento della sicurezza.- Promozione della collaborazione tra gli educatori europei nel campo della cybersecurity per lo sviluppo e il mantenimento di materiali didattici, mediante l'uso e lo sviluppo di strumenti tecnologici innovativi, ambienti collaborativi e servizi di supporto alla gestione di una comunità transnazionale dedicata.- Fornitura di strumenti innovativi per la valutazione e la validazione dei risultati dell'apprendimento (grading), finalizzati a supportare la verifica di attività collaborative e pratiche negli istituti di istruzione superiore europei e a definire linee guida per l'implementazione istituzionale dell'approccio di apprendimento e validazione COLTRANE.
+    en: COLTRANE aims to improve cyber security awareness education at higher education institutions across Europe. COLTRANE’s objective is to create a Europe-wide community of cyber security awareness educators, providing a collaborative environment with tools and methodologies, and developing a framework for sharing both learning resources and best practice.The main objectives of the COLTRANE project are:- To develop a methodology for cyber security awareness education in higher education.- To modernise and streamline cyber security education across Europe by developing innovative educational concepts and teaching and learning methodologies.- To develop an educational concept for cyber security awareness that brings about a paradigm shift from the current perception of cyber security to viewing it as a collective social and organisational issue in which every employee and citizen can play a part in improving cyber security.- To promote collaboration amongst European educators in the field
+      of cyber security for the development and maintenance of educational materials. This action includes both the innovative use and development of technological support (providing a collaborative environment), as well as providing technical support for the management of a transnational community tailored to the context of cyber security education.- To provide tools for the innovative assessment and validation of learning outcomes (grading) to enable the evaluation of the collaborative and practical context of the project’s materials within European higher education institutions. Furthermore, the toolkit will provide guidelines for the institutional implementation of the new COLTRANE learning and validation approach.
+  keywords:
+    it: ICT - new technologies - digital competencesPedagogy and didacticsOvercoming skills mismatches (basic/transversal)
+    en: ICT - new technologies - digital competencesPedagogy and didacticsOvercoming skills mismatches (basic/transversal)
+  Periodo:
+    it: 1 Novembre 2020 - 31 Agosto 2023
+    en: 1 November 2020 - 31 August 2023
+  Inizio:
+    it: 01/11/2020
+    en: 01/11/2020
+  Fine:
+    it: 31/08/2023
+    en: 31/08/2023
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Erasmus+
+    en: Erasmus+
+  Tipo di finanziamento:
+    it: Programmi di formazione da bandi europei e internazionali/esteri
+    en: Training programmes funded by European and international/foreign calls
+  Finanziatore:
+    it: Austria's Agency for Education and Internationalisation
+    en: Austria's Agency for Education and Internationalisation
+  Importo (euro):
+    it: 66.927,00
+    en: 66.927,00
+  Programme Details:
+    it: 'Erasmus+ KA203 (Agreement Number: 2020-1-AT01-KA203-078070)'
+    en: 'Erasmus+ KA203 (Agreement Number: 2020-1-AT01-KA203-078070)'
+  Partners:
+    it: Università degli Studi di Salerno (IT) | Austrian Institute of Technology - AIT (AT) | University of Vienna (AT) | Wise & Munro (NL) | University of Oulu (FI) | University of Nottingham (UK)
+    en: Università degli Studi di Salerno (IT) | Austrian Institute of Technology - AIT (AT) | University of Vienna (AT) | Wise & Munro (NL) | University of Oulu (FI) | University of Nottingham (UK)
+   
+  
+  Link:
+    it:
+      - label: Erasmus funded project
+        url: https://erasmus-plus.ec.europa.eu/it/projects/search/details/2020-1-AT01-KA203-078070
+      - label: Website
+        url: https://coltrane.ait.ac.at/
+    en:
+      - label: Erasmus funded project
+        url: https://erasmus-plus.ec.europa.eu/it/projects/search/details/2020-1-AT01-KA203-078070
+      - label: Website
+        url: https://coltrane.ait.ac.at/
+  logos:
+    progetto: /assets/media/00c5e1f4649062-coltrane-logo.jpg
+    partner:
+      - /assets/media/1d7139d6fabe3e-pngegg.png
+ 
+- id: analisi-e-ottimizzazione-di-programmi-per-high-performance-computing
+  source_row: 10
+  Responsabile:
+    it: Cosenza Biagio
+    en: Cosenza Biagio
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: Analisi e ottimizzazione di programmi per high-performance computing
+    en: Analisi e ottimizzazione di programmi per high-performance computing
+  Acronimo:
+    it: 'High-Performance Computing'
+    en: 'High-Performance Computing'
+  Descrizione:
+    it: ''
+    en: ''
+  keywords:
+    it: ''
+    en: ''
+  Periodo:
+    it: 9 Ottobre 2019 - 31 Dicembre 2022
+    en: 9 October 2019 - 31 December 2022
+  Inizio:
+    it: 09/10/2019
+    en: 09/10/2019
+  Fine:
+    it: 31/12/2022
+    en: 31/12/2022
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Fondi dell'ateneo
+    en: University funds
+  Tipo di finanziamento:
+    it: Fondi dell'ateneo
+    en: University funds
+  Finanziatore:
+    it: Università degli Studi di Salerno
+    en: Università degli Studi di Salerno
+  Importo (euro):
+    it: 1.549,37
+    en: 1.549,37
+  Programme Details:
+    it: ''
+    en: ''
+  Partner:
+    it: ''
+    en: ''
+  Link:
+    it: ''
+    en: ''
+  logos:
+    progetto: 
+    partner:
+      - /assets/media/LogoUnisa.jpeg
+      - /assets/media/44583057a10036-italy-1.png
+
+- id: progetto-pilota-piattaforma-tecnologica-intelligente-per-la-gestione-dei-processi-industriali-logistico-produttivi-di-filiera-ottimizzati-in-ottica-di-tracciabilita-e-anticontraffazione
+  source_row: 11
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: Progetto PILOTA - Piattaforma tecnologica Intelligente per la gestione dei processi industriali Logistico-produttivi di filiera, Ottimizzati in ottica di Tracciabilità e Anticontraffazione
+    en: Progetto PILOTA - Intelligent Technology Platform for Managing Logistics and Production Processes Across the Supply Chain, Optimised for Traceability and Anti-Counterfeiting
+  Acronimo:
+    it: 'Progetto PILOTA'
+    en: 'Progetto PILOTA'
+  Descrizione:
+    it: |
+      Il progetto intende applicare le migliori tecnologie e processi dell’ICT per realizzare una piattaforma per la gestione ottimizzata dei processi industriali logistico-produttivi lungo tutta la filiera, dalla definizione della proposta commerciale, all’approvvigionamento, alla produzione e alla schedulazione delle attività, considerando la tracciabilità per garantire la qualità e l’anticontraffazione. La piattaforma intende offrire i propri servizi secondo un approccio SaaS (Software as a Service) e operare da remoto su architettura Cloud.
+    en: |
+      The project aims to apply advanced ICT technologies and processes to develop a platform for the optimised management of industrial logistics and production processes throughout the supply chain, from the definition of commercial proposals to procurement, production and activity scheduling. Traceability mechanisms are incorporated to ensure quality and prevent counterfeiting. The platform is designed to provide its services through a SaaS (Software as a Service) approach and operate remotely on a cloud architecture.
+  keywords:
+    it: Progetto PILOTA, ICT, processi industriali, logistica, filiera produttiva, tracciabilità, anticontraffazione, SaaS, Cloud
+    en: PILOTA Project, ICT, industrial processes, logistics, supply chain, traceability, anti-counterfeiting, SaaS, Cloud
+  Periodo:
+    it: 1 Gennaio 2020 - 31 Dicembre 2022
+    en: 1 January 2020 - 31 December 2022
+  Inizio:
+    it: 01/01/2020
+    en: 01/01/2020
+  Fine:
+    it: 31/12/2022
+    en: 31/12/2022
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: '563.287,50'
+    en: '563,287.50'
+  Programme Details:
+    it: |
+      Call for Proposal: PON I&C 2014-2020, Fondo per la Crescita Sostenibile - Sportello Fabbrica Intelligente, ai sensi del D.M. 5 marzo 2018, Capo III.
+      Riferimento progetto: n. 77.
+      CUP: B46G20000870005.
+      COR: 3392250.
+
+      Budget per il partner UNISA:
+      - Costi ammissibili: 563.287,50 euro.
+      - Contributo complessivo alla spesa: 288.673,44 euro.
+      - Contributo-base per attività di ricerca industriale: 183.045,63 euro (50%).
+      - Contributo-base per attività di sviluppo sperimentale: 49.299,06 euro (25%).
+      - Maggiorazione per effettiva collaborazione tra imprese: 56.328,75 euro (10% dei costi agevolati).
+    en: |
+      Call for Proposal: PON I&C 2014-2020, Sustainable Growth Fund - Smart Factory scheme, pursuant to Ministerial Decree of 5 March 2018, Chapter III.
+      Project reference: no. 77.
+      CUP: B46G20000870005.
+      COR: 3392250.
+
+      UNISA partner budget:
+      - Eligible costs: EUR 563,287.50.
+      - Total grant contribution: EUR 288,673.44.
+      - Base contribution for industrial research activities: EUR 183,045.63 (50%).
+      - Base contribution for experimental development activities: EUR 49,299.06 (25%).
+      - Additional contribution for effective collaboration between companies: EUR 56,328.75 (10% of eligible costs).
+  Partner:
+    it: ACT OPERATIONS RESEARCH IT SRL (capofila)|GEEK LOGICA SRL|Università degli Studi di Salerno - Dipartimento di Informatica
+    en: ACT OPERATIONS RESEARCH IT SRL (coordinator)|GEEK LOGICA SRL|University of Salerno - Department of Computer Science
+  Link:
+    it:
+    - label: Website
+      url: https://www.di.unisa.it/ricerca/focus?id=813
+    en:
+    - label: Website
+      url: https://www.di.unisa.it/ricerca/focus?id=813
+  logos:
+    progetto: /assets/media/logo_PON_logoUnificato.png
+    partner:
+      - /assets/media/logo_UE_pilota.png
+      - /assets/media/logoMIMIT_ITA.svg
+
+- id: vasari-di
+  source_row: 12
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: VASARI
+    en: VASARI
+  Acronimo:
+    it: 'VASARI'
+    en: 'VASARI'
+  Descrizione:
+    it: 'Progetto “VASARI – VAlorizzazione Smart del patrimonio ARtistico delle città Italiane”, promosso e attuato da SANTER REPLY S.P.A. (capofila), @CULT S.r.l., Officine Rambaldi S.r.l., ILLOGIC S.r.l., HERITAGE S.r.l., Risorse S.r.l., Università degli Studi di Milano, Università degli Studi di Salerno, Università degli Studi del Molise, DATABENC S.c.a.r.l. (CONFORM S.c.a.r.l.; WebGenesys S.r.l.; ES S.r.l. Progetti e Sistemi), Consorzio Interuniversitario Nazionale per l’Informatica – CINI (Politecnico di Bari; Università degli Studi dell’Aquila; Università degli Studi di Palermo; Università degli Studi del Sannio di Benevento), a valere sull’avviso di cui al Decreto Direttoriale del MIUR n. 1735/2017 (Avviso per la presentazione di progetti di ricerca industriale e sviluppo sperimentale nelle 12 Aree di specializzazione individuate dal PNR 2015-2020) mette a sistema le più recenti innovazioni delle tecnologie digitali per dare una nuova prospettiva di sviluppo alle attività di valorizzazione,
+      fruizione e gestione delle opere d’arte, sia museali che a cielo aperto.Nell’ambito di una sempre più ampia strategia nazionale per la valorizzazione dell’immenso patrimonio artistico-culturale, il progetto VASARI mette a sistema le più recenti innovazioni delle tecnologie digitali per cambiare radicalmente le attività di valorizzazione, fruizione e gestione delle opere d’arte, sia museali che a cielo aperto. Al centro di questa ambiziosa finalità c’è un cambio di paradigma rispetto all’approccio seguito sinora: VASARI costruisce un nuovo spazio culturale in cui gli spazi fisici di musei e siti storici con il loro patrimonio di opere sono integrati nello spazio digitale di contenuti e servizi culturali e fra loro interconnessi in una logica multi-sito. Il visitatore e le opere sono al centro di tale spazio in cui è favorita la conoscenza, la fruizione e la partecipazione da parte di cittadini e turisti, e facilitata la gestione, la valorizzazione e la cooperazione da parte di istituzioni
+      culturali.'
+    en: 'VASARI – Smart Enhancement of the Artistic Heritage of Italian Cities: piattaforme digitali e tecnologie intelligenti per la fruizione e valorizzazione del patrimonio artistico delle città italiane (CUP B26G18001140005). The “VASARI – Smart Enhancement of the Artistic Heritage of Italian Cities” project, promoted and implemented by SANTER REPLY S.P.A. (lead partner), @CULT S.r.l., Officine Rambaldi S.r.l., ILLOGIC S.r.l., HERITAGE S.r.l., Risorse S.r.l., University of Milan, University of Salerno, University of Molise, DATABENC S.c.a.r.l. (CONFORM S.c.a.r.l.; WebGenesys S.r.l.; ES S.r.l. Progetti e Sistemi), the National Inter-University Consortium for Informatics – CINI (Bari Polytechnic; University of L’Aquila; University of Palermo; University of Sannio, Benevento), pursuant to the call for proposals set out in MIUR Directorial Decree No. 1735/2017 (Call for the submission of industrial research and experimental development projects in the 12 areas of specialisation identified
+      by the 2015–2020 National Research Programme) brings together the latest innovations in digital technologies to provide a new perspective on the development of activities relating to the promotion, enjoyment and management of works of art, both in museums and in the open air.As part of an ever-expanding national strategy for the promotion of our immense artistic and cultural heritage, the VASARI project harnesses the latest innovations in digital technology to radically transform the promotion, enjoyment and management of works of art, both in museums and in open-air settings. At the heart of this ambitious aim lies a paradigm shift from the approach followed to date: VASARI creates a new cultural space in which the physical spaces of museums and historic sites, with their heritage of artworks, are integrated into the digital space of cultural content and services and interconnected within a multi-site framework. Visitors and the artworks are at the heart of this space, where knowledge,
+      engagement and participation by citizens and tourists are encouraged, whilst management, promotion and cooperation by cultural institutions are facilitated.'
+  keywords:
+    it: Digital Cultural HeritageSmart TourismAugmented and Virtual Reality (AR/VR)
+    en: Digital Cultural HeritageSmart TourismAugmented and Virtual Reality (AR/VR)
+  Periodo:
+    it: 15 Febbraio 2018 - 30 Novembre 2021
+    en: 15 February 2018 - 30 November 2021
+  Inizio:
+    it: 15/02/2018
+    en: 15/02/2018
+  Fine:
+    it: 30/11/2021
+    en: 30/11/2021
+  Proroga:
+    it: 28/02/2022
+    en: 28/02/2022
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Finanziatore:
+    it: Ministero dell'Istruzione e del Merito - MIM
+    en: Ministero dell'Istruzione e del Merito - MIM
+  Importo (euro):
+    it: 352.476,00
+    en: 352.476,00
+  Programme Details:
+    it: 'MIUR – PON / Bando Nazionale (Finanziamento totale partenariato: € 4.067.310,06; quota UNISA: € 352.476,00)'
+    en: 'MIUR – PON / Bando Nazionale (Finanziamento totale partenariato: € 4.067.310,06; quota UNISA: € 352.476,00)'
+  Partner:
+    it: 'SANTER REPLY SpA (capofila) | @CULT Srl | ILLOGIC Srl | HERITAGE Srl | Officine Rambaldi Srl | Risorse Srl | Università degli Studi di Milano | Università degli Studi di Salerno | Università degli Studi del Molise | DATABENC SCaRL | Consorzio Interuniversitario Nazionale per l’Informatica (CINI) | Università degli Studi dell’Aquila | Università degli Studi di Palermo | Università degli Studi del Sannio di Benevento | Politecnico di Bari'
+    en: 'SANTER REPLY SpA (lead partner) | @CULT Srl | ILLOGIC Srl | HERITAGE Srl | Officine Rambaldi Srl | Risorse Srl | University of Milan | University of Salerno | University of Molise | DATABENC SCaRL | National Interuniversity Consortium for Informatics (CINI) | University of L’Aquila | University of Palermo | University of Sannio | Polytechnic University of Bari'
+  links:
+  - label: Website
+    url: "https://vasari.conform.it/"
+  logos:
+    progetto: /assets/media/Logo-VASARI-web-dark.png
+    partner:
+      - /assets/media/d4338e80706013-mur-logo.png
+      - /assets/media/44583057a10036-italy-1.png
+
+- id: chis-cultural-heritage-information-system
+  source_row: 14
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: CHIS - Cultural Heritage Information System
+    en: CHIS - Cultural Heritage Information System
+  Acronimo:
+    it: 'CHIS'
+    en: 'CHIS'
+  Descrizione:
+    it: Il progetto CHIS mira a utilizzare le nuove tecnologie per promuovere, in modo innovativo e sostenibile, il patrimonio naturale e culturale del nostro Paese, unico al mondo, avvalendosi di un’infrastruttura tecnologica portatile, adattabile e modulare; a trarre vantaggio da questo patrimonio in modo intelligente, tenendo conto e valorizzando le differenze culturali, gli interessi e il desiderio di “imparare” dall’esperienza, con un elevato grado di personalizzazione e la tutela dei gruppi vulnerabili quali persone con disabilità, anziani e bambini; trasmettere questo patrimonio alle generazioni future, in modo sicuro e valorizzato, grazie all’approccio innovativo del progetto, sottolineando che il patrimonio culturale è un bene di tutta l’umanità e che le comunità devono preservare e promuovere il patrimonio che hanno ricevuto.Gli obiettivi principali del progetto possono essere sintetizzati nello studio e nella prototipazione di un’architettura ICT innovativa – basata su cloud,
+      dispositivi mobili e web – che, grazie all’«Internet delle cose», consenta di fornire «intelligenza» a un determinato contesto. Data l’eterogeneità e la molteplicità degli scenari e delle aree in cui la piattaforma CHIS è applicabile, nel progetto si procederà alla definizione e all’implementazione della piattaforma.
+    en: CHIS project aims to use new technologies in order to promote, in an innovative and sustainable way, the natural and cultural heritage of our country that is unique in the world, using a portable, adaptable and modular technological infrastructure; benefit from this heritage in an intelligent way, taking into account and valuing cultural differences, interests, the desire to “learn” from the experience, with a high customization, and the protection of vulnerable groups such as disabled, seniors and children; deliver this heritage to future generations, in a safe and enhanced way, thanks to the innovative approach of the project, highlighting that cultural heritage is a good of all humanity and the communities must preserve and promote the heritage they have received.The main objectives of the project can be summarized in the study and prototyping of an innovative ICT architecture – cloud, mobile and web based – that, thanks to “Internet of Things”, enables them to provide “intelligence”
+      to a given context. Given the heterogeneity and multiplicity of scenarios and the areas in which the platform CHIS is applicable, in the project will be used for the platform definition and implementation.
+  keywords:
+    it: Digital Cultural HeritageInternet of Things (IoT)Smart Cultural Tourism
+    en: Digital Cultural HeritageInternet of Things (IoT)Smart Cultural Tourism
+  Periodo:
+    it: 1 Novembre 2013 - 31 Dicembre 2016
+    en: 1 November 2013 - 31 December 2016
+  Inizio:
+    it: 01/11/2013
+    en: 01/11/2013
+  Fine:
+    it: 31/12/2016
+    en: 31/12/2016
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Finanziatore:
+    it: MIUR (Ministero dell'Istruzione, dell'Università e della Ricerca)
+    en: MIUR (Ministero dell'Istruzione, dell'Università e della Ricerca)
+  Importo (euro):
+    it: 300.000,00
+    en: 300.000,00
+  Programme Details:
+    it: Nazionale - Programma Operativo Nazionale "Ricerca e Competitività" 2007-2013 - PON03PE_00099_1
+    en: Nazionale - Programma Operativo Nazionale "Ricerca e Competitività" 2007-2013 - PON03PE_00099_1
+  Partner:
+    it: Ancitel | Atheneum | CID | CINI | CONFORM | FR | Ganosis | Glossa | Innova | INTELTEC | Izzo Restauri | System Management | TEBE | Technova | Università degli Studi di Salerno | Università degli Studi di Napoli
+    en: Ancitel | Atheneum | CID | CINI | CONFORM | FR | Ganosis | Glossa | Innova | INTELTEC | Izzo Restauri | System Management | TEBE | Technova | Università degli Studi di Salerno | Università degli Studi di Napoli
+  Link:
+    it: https://www.consorzio-cini.it/index.php/en/menu-projects/naz-reg-projects/583-cultural-heritage-information-system-chis
+    en: https://www.consorzio-cini.it/index.php/en/menu-projects/naz-reg-projects/583-cultural-heritage-information-system-chis
+  logos:
+    progetto: 
+    partner:
+      - /assets/media/d4338e80706013-mur-logo.png
+      - /assets/media/44583057a10036-italy-1.png
+
+
+- id: snecs-social-network-of-historic-centre-entities-piattaforma-social-e-semantica-per-la-connessione-e-valorizzazione-delle-entita-dei-centri-storici
+  source_row: 15
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: 'SNECS - Social Network of Historic Centre Entities: piattaforma social e semantica per la connessione e valorizzazione delle entità dei centri storici.'
+    en: 'SNECS - Social Network of Historic Centre Entities: piattaforma social e semantica per la connessione e valorizzazione delle entità dei centri storici.'
+  Acronimo:
+    it: 'SNECS'
+    en: 'SNECS'
+  Descrizione:
+    it: Il progetto di ricerca SNECS, Social Network delle Entità dei Centri Storici, intende raccogliere e trasmettere i contenuti della conoscenza scientifica di carattere artistico, archeologico, letterario, storico–filosofico sul territorio della Campania, con particolare enfasi sui centri storici, attivando approcci multisciplinari di indagine e fruizione che coinvolgono competenze di tutti i settori scientifici.
+    en: The research project SNECS, will gather and communicate the contents of the scientific knowledge of artistic, archaeological, literary, historical and philosophical nature in the territory of Regione Campania, with an emphasis on historic centers, activating new multidisciplinary research approaches which involve a wide range of competencie
+  keywords:
+    it: Digital Cultural HeritageMultidisciplinary ResearchKnowledge Management
+    en: Digital Cultural HeritageMultidisciplinary ResearchKnowledge Management
+  Periodo:
+    it: 1 Novembre 2013 - 31 Dicembre 2016
+    en: 1 November 2013 - 31 December 2016
+  Inizio:
+    it: 01/11/2013
+    en: 01/11/2013
+  Fine:
+    it: 31/12/2016
+    en: 31/12/2016
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Finanziatore:
+    it: MIUR (Ministero dell'Istruzione, dell'Università e della Ricerca)
+    en: MIUR (Ministero dell'Istruzione, dell'Università e della Ricerca)
+  Importo (euro):
+    it: 88.930,00
+    en: 88.930,00
+  Programme Details:
+    it: POR Campania FESR (Distretto ad Alta Tecnologia per i Beni Culturali)
+    en: POR Campania FESR (Distretto ad Alta Tecnologia per i Beni Culturali)
+  Partner:
+    it: ''
+    en: ''
+  Link:
+    it: https://bandi.mur.gov.it/bandi.php/public/fellowship/id_fellow/110496
+    en: https://bandi.mur.gov.it/bandi.php/public/fellowship/id_fellow/110496
+  logos:
+    progetto:
+    partner:
+      - /assets/media/d4338e80706013-mur-logo.png
+      - /assets/media/44583057a10036-italy-1.png
+
+- id: xrtourguide-an-xr-platform-to-guide-real-life-experiences-withcommunity-driven-multimodal-digital-content
+  source_row: 16
+  Responsabile:
+    it: Spagnuolo Carmine
+    en: Spagnuolo Carmine
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: XRTourGuide - An XR platform to guide real-life experiences withcommunity-driven multimodal digital content
+    en: XRTourGuide - An XR platform to guide real-life experiences withcommunity-driven multimodal digital content
+  Acronimo:
+    it: 'XRTourGuide'
+    en: 'XRTourGuide'
+  Descrizione:
+    it: XRTourGuide è un sottoprogetto del progetto europeo FUTURAL (Empowering the FUTure through innovative Smart Solutions for rURAL areas), finanziato dalla Commissione Europea nell’ambito del programma Horizon Europe. Il progetto sviluppa una soluzione basata sulle tecnologie di Extended Reality (XR) per valorizzare il turismo e il patrimonio dei territori rurali, attraverso esperienze digitali e immersive. XRTourGuide coinvolge l’Università degli Studi di Salerno, in qualità di capofila, PICARESQUE SRL e la Comunità Montana Bussento – Lambro e Mingardo.
+    en: XRTourGuide is a sub-project of the European FUTURAL project (Empowering the FUTure through innovative Smart Solutions for rURAL areas), funded by the European Commission under the Horizon Europe programme. The project is developing a solution based on Extended Reality (XR) technologies to promote tourism and the heritage of rural areas through digital and immersive experiences. XRTourGuide involves the University of Salerno, as lead partner, PICARESQUE SRL and the Bussento – Lambro and Mingardo Mountain Community.
+  keywords:
+    it: Extended Reality (XR)Artificial Intelligence (AI)Public Cloud
+    en: Extended Reality (XR)Artificial Intelligence (AI)Public Cloud
+  Periodo:
+    it: giugno 2025 - giugno 2026
+    en: June 2025 - June 2026
+  Inizio:
+    it: 01-06-2025
+    en: 01-06-2025
+  Fine:
+    it: 31-05-2026
+    en: 31-05-2026
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Horizon Europe
+    en: Horizon Europe
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi europei e internazionali/esteri
+    en: Funding from European and international/foreign calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: €119,880
+    en: €119,880
+  Programme Details:
+    it: Horizon Europe (Open Call / Progetto europeo)
+    en: Horizon Europe (Open Call / Progetto europeo)
+  Partner:
+    it: Università degli Studi di Salerno – Fisciano (SA) – Italia (capofila)PICARESQUE SRL – Aversa (CE) - ItaliaComunità Montana Bussento – Lambro e Mingardo – Futani (SA) - Italia
+    en: Università degli Studi di Salerno – Fisciano (SA) – Italia (capofila)PICARESQUE SRL – Aversa (CE) - ItaliaComunità Montana Bussento – Lambro e Mingardo – Futani (SA) - Italia
+  Link:
+    it:
+      - label: Progetto UE
+        url: https://futural-project.eu/open-call-sub-projects/xrtourguide/
+      - label: Sito del progetto
+        url: https://isislab-unisa.github.io/XRTourGuide/
+      - label: Blog & Newsletter
+        url: https://xrtourguide.substack.com/
+    en:
+      - label: EU funded project
+        url: https://futural-project.eu/open-call-sub-projects/xrtourguide/
+      - label: Project website
+        url: https://isislab-unisa.github.io/XRTourGuide/
+      - label: Blog & Newsletter
+        url: https://xrtourguide.substack.com/
+  logos:
+    progetto: /assets/media/2731f891b8000b-logoxrtourguide.png
+    partner:
+      - /assets/media/df2f71422c7439-logo-horizon.jpg
+      - /assets/media/552a0e478ddeae-futural-logo.png
+ 
+
+- id: xrtwinscape-advancing-contextualized-learning-and-training-for-industry-5-0-through-immersive-virtual-environments
+  source_row: 17
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Spagnuolo Carmine
+    en: Spagnuolo Carmine
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: XRTwinScape - Advancing Contextualized Learning and Training for Industry 5.0 Through Immersive Virtual Environments
+    en: XRTwinScape - Advancing Contextualized Learning and Training for Industry 5.0 Through Immersive Virtual Environments
+  Acronimo:
+    it: XRTwinScape
+    en: XRTwinScape
+  Descrizione:
+    it: XRTwinScape rivoluziona la formazione del personale consentendo una preparazione efficace in ambienti virtuali realistici, senza i rischi e i limiti intrinseci degli spazi fisici. La nostra soluzione innovativa si avvale di rappresentazioni virtuali altamente dettagliate in scala 1:1 degli spazi di lavoro fisici (gemelli digitali) e di sessioni di formazione immersive per un apprendimento contestualizzato.Utilizziamo tecnologie all’avanguardia, tra cui il Gaussian Splatting, una tecnica di rendering basata sull’intelligenza artificiale, per la creazione rapida e ad alta fedeltà di gemelli digitali che preservano un livello eccezionale di dettaglio visivo
+    en: XRTwinScape revolutionizes workforce training by enabling effective preparation in realistic, virtual environments without the inherent risks and limitations of physical spaces. Our innovative solution leverages highly detailed 1:1 virtual representations of physical workspaces (digital twins) and immersive training lessons for contextualized learning.We utilize cutting-edge technology, including Gaussian Splatting, an AI-powered rendering technique, for rapid, high-fidelity digital twin creation that preserves exceptional visual detail
+  keywords:
+    it: Extended Reality (XR)Cultural HeritageSmart Tourism
+    en: Extended Reality (XR)Cultural HeritageSmart Tourism
+  Periodo:
+    it: '2025'
+    en: '2025'
+  Inizio:
+    it: 1 Aprile 2025
+    en: 1 April 2025
+  Fine:
+    it: 31 Marzo 2026
+    en: 31 March 2026
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Horizon Europe
+    en: Horizon Europe
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi europei e internazionali/esteri
+    en: Funding from European and international/foreign calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: ''
+    en: ''
+  Programme Details:
+    it: Horizon Europe
+    en: Horizon Europe
+  Partner:
+    it: 'FMTS (https://www.fmtsgroup.it/) | Eduwork (https://www.eduwork.it/) | Cerict (https://www.cerict.it/en/) | PICARESQUE Studio SRL (https://tech.picaresquestudio.com/)'
+    en: 'FMTS (https://www.fmtsgroup.it/) | Eduwork (https://www.eduwork.it/) | Cerict (https://www.cerict.it/en/) | PICARESQUE Studio SRL (https://tech.picaresquestudio.com/)'
+  Link:
+    it:
+      - label: Progetto UE
+        url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/9065?keywords=XR2LEARN&isExactMatch=true&status=31094501,31094502,31094503&order=DESC&pageNumber=1&pageSize=50&sortBy=startDate
+      #- label: Sito del progetto
+        #url: https://xrtwinscape.di.unisa.it/
+      - label: EU Open Call 2
+        url: https://xr2learn.eu/open-call-2/
+      - label: Website
+        url: https://isislab-unisa.github.io/XRTwinScape/
+      - label: Codice sorgente e documentazione
+        url: https://github.com/isislab-unisa/XRTwinScape
+    en:
+      - label: EU funded project
+        url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/9065?keywords=XR2LEARN&isExactMatch=true&status=31094501,31094502,31094503&order=DESC&pageNumber=1&pageSize=50&sortBy=startDate
+      #- label: Project website
+        #url: https://xrtwinscape.di.unisa.it/
+      - label: EU Open Call 2
+        url: https://xr2learn.eu/open-call-2/
+      - label: Website
+        url: https://isislab-unisa.github.io/XRTwinScape/
+      - label: Source code and documentation
+        url: https://github.com/isislab-unisa/XRTwinScape
+  logos:
+    progetto: /assets/media/642712f4fceb52-twinscape-logo.png
+    partner:
+      - /assets/media/df2f71422c7439-logo-horizon.jpg
+      - /assets/media/0465e0af7b9445-xr2-learn-logo.png
+
+
+- id: cromo-crowdsourced-monitoring-of-distributed-cultural-resources
+  source_row: 18
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: 'CROMO: CROwdsourced MOnitoring of distributed Cultural Resources'
+    en: 'CROMO: CROwdsourced MOnitoring of distributed Cultural Resources'
+  Acronimo:
+    it: 'CROMO'
+    en: 'CROMO'
+  Descrizione:
+    it: Il progetto sviluppa una piattaforma distribuita che consente agli utenti di inviare fotografie per il monitoraggio di un sito del patrimonio culturale di ampia portata. Queste immagini vengono analizzate utilizzando strumenti di intelligenza artificiale per fornire un supporto decisionale alla sua gestione.The project is a winner of the CHANGES | Spoke 8 Cascade Call. (Bando)
+    en: The project develops a distributed platform that allows users to contribute photographs for the monitoring of a widespread cultural heritage site. These images are analyzed using artificial intelligence tools to provide decision-support for its management.
+  keywords:
+    it: Cultural Heritage MonitoringArtificial Intelligence (AI)Crowdsourcing
+    en: Cultural Heritage MonitoringArtificial Intelligence (AI)Crowdsourcing
+  Periodo:
+    it: '2024'
+    en: '2024'
+  Inizio:
+    it: Ottobre 2024
+    en: October 2024
+  Fine:
+    it: Novembre 2025
+    en: November 2025
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: PNRR
+    en: NRRP (PNRR)
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Finanziatore:
+    it: MUR – Ministero dell'Università e della Ricerca
+    en: MUR – Ministero dell'Università e della Ricerca
+  Importo (euro):
+    it: ''
+    en: ''
+  Programme Details:
+    it: 'PNRR – Piano Nazionale di Ripresa e Resilienza PE5 CHANGES – Cultural Heritage Active Innovation for Sustainable Society.Project code: PE_00000020 – SPOKE 8 CUP B53C22003780006'
+    en: 'PNRR – Piano Nazionale di Ripresa e Resilienza PE5 CHANGES – Cultural Heritage Active Innovation for Sustainable Society.Project code: PE_00000020 – SPOKE 8 CUP B53C22003780006'
+  
+  Partner:
+    it: 'CeRICT (https://www.cerict.it/it) | Dipartimento di Informatica – Università degli Studi di Salerno (http://www.di.unisa.it/) | Dipartimento di Ingegneria Industriale (DIIN) – Università degli Studi di Salerno (https://www.diin.unisa.it/) | Dipartimento di Scienze del Patrimonio Culturale (DiSPaC) – Università degli Studi di Salerno (https://www.dispac.unisa.it/) | QuantumNet (https://www.quantum-net.it/) | Cityopensource (https://www.cityopensource.com/)'
+    en: 'CeRICT (https://www.cerict.it/it/) | Department of Computer Science – University of Salerno (http://www.di.unisa.it/) | Department of Industrial Engineering (DIIN) – University of Salerno (https://www.diin.unisa.it/) | Department of Cultural Heritage Sciences (DiSPaC) – University of Salerno (https://www.dispac.unisa.it/) | QuantumNet (https://www.quantum-net.it/) | Cityopensource (https://www.cityopensource.com/)'
+  
+  Link:
+    it:
+      - label: "CHANGES Cascade Funding Call – Approval and Funding Decree"
+        url: https://www.uniroma1.it/sites/default/files/field_file_allegati/decreto_approvaz._finanz._pe5_changes_-.pdf
+      - label: Website
+        url: https://www.progettocromo.it/
+      - label: Blog & Newsletter
+        url: https://progettocromo.substack.com/
+    en:
+      - label: "CHANGES Cascade Funding Call – Approval and Funding Decree"
+        url: https://www.uniroma1.it/sites/default/files/field_file_allegati/decreto_approvaz._finanz._pe5_changes_-.pdf
+      - label: Website
+        url: https://www.progettocromo.it/
+      - label: Blog & Newsletter
+        url: https://progettocromo.substack.com/Update project catalog and redesign projects page
+
+  # logos displayed on the project detail page
+  logos:
+    progetto: /assets/media/3e5b7613a145a6-cromo.png
+    partner:
+      - /assets/media/d4338e80706013-mur-logo.png
+      - /assets/media/EN_co_fundedvertical_RGB_Monochrome.png
+      - /assets/media/44583057a10036-italy-1.png
+
+- id: sermas-socially-acceptable-extended-reality-models-and-systems
+  source_row: 19
+  Responsabile:
+    it: Carmine Spagnuolo
+    en: Carmine Spagnuolo
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: SERMAS – Socially Acceptable Extended Reality Models and Systems
+    en: SERMAS – Socially Acceptable Extended Reality Models and Systems
+  Acronimo:
+    it: 'SERMAS'
+    en: 'SERMAS'
+  Descrizione:
+    it: 3Dify è un'applicazione web intuitiva e open source che consente agli utenti finali di convertire senza sforzo immagini 2D in avatar 3D realistici, senza richiedere competenze tecniche nella modellazione 3D. 3Dify sfrutta al meglio l'intelligenza artificiale, con l'obiettivo di ridurre al minimo il lavoro manuale necessario per estrarre i tratti del viso e convertirli in una rappresentazione MakeHuman. Tuttavia, gli utenti non vengono sostituiti dalle soluzioni di IA, poiché possono comunque perfezionare manualmente i tratti del viso, selezionare le acconciature, mettere a punto i colori e le proporzioni del corpo e persino aggiungere espressioni emotive, creando così uno strumento altamente versatile per la creazione di avatar. Il ruolo attivo degli utenti finali definisce un nuovo paradigma, consentendo alle persone di creare avatar semi-realistici sfruttando Unity per un rendering ad alta fedeltà, la generazione di ombre in tempo reale, la personalizzazione avanzata, le animazioni
+      dinamiche e il feedback emotivo.
+    en: 3Dify is a user-friendly and open-source web application to empower end-users to effortlessly convert 2D images into realistic 3D avatars requiring no technical skills in 3D modeling. 3Dify makes the best out of AI, intending to minimize the craft-making for extracting face features and converting them into MakeHuman representation. However, users are not substituted by AI solutions, as they can still manually refine facial features, select hairstyles, fine-tune colours and body proportions, and even add emotional expressions, creating a highly versatile tool for avatar authoring. The active role of end-users sets a new paradigm, allowing individuals to create semi-realistic avatars leveraging Unity for high-fidelity rendering, real-time shadow generation, advanced customization, dynamic animations, and emotional feedback.
+  keywords:
+    it: ''
+    en: ''
+  Periodo:
+    it: Gennaio 2024 - Gennaio 2025
+    en: January 2024 - January 2025
+  Inizio:
+    it: 01/01/2024
+    en: 01/01/2024
+  Fine:
+    it: 31/01/2025
+    en: 31/01/2025
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Horizon Europe
+    en: Horizon Europe
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi europei e internazionali/esteri
+    en: Funding from European and international/foreign calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: ''
+    en: ''
+  Programme Details:
+    it: Horizon Europe Research and Innovation Programme (Grant Agreement 101070351 / Open Call 3Dify)
+    en: Horizon Europe Research and Innovation Programme (Grant Agreement 101070351 / Open Call 3Dify)
+  Partner:
+    it: Poste Italiane | CeRICT | Università di Modena e Reggio Emilia | Technische Universität Darmstadt | DW Innovation | F6S Innovation | Spindox Labs | King's College London | SUPSI
+    en: Poste Italiane | CeRICT | Università di Modena e Reggio Emilia | Technische Universität Darmstadt | DW Innovation | F6S Innovation | Spindox Labs | King's College London | SUPSI
+  Link:
+    it:
+      - label: 3Dify - Sermas
+        url: https://sermasproject.eu/3dify/
+      - label: The project
+        url: https://isislab-unisa.github.io/3dify/
+      - label: Meet the project 3Dify
+        url: https://sermasproject.eu/meet-the-project-3dify/
+    en:
+      - label: 3Dify - Sermas
+        url: https://sermasproject.eu/3dify/
+      - label: The project
+        url: https://isislab-unisa.github.io/3dify/
+      - label: Meet the project 3Dify
+        url: https://sermasproject.eu/meet-the-project-3dify/
+  logos:
+    progetto: /assets/media/60f5533fb58ff4-3dify-sermas.png
+    partner:
+      - /assets/media/df2f71422c7439-logo-horizon.jpg
+   
+
+- id: neolaia-transforming-regions-for-an-inclusive-europe
+  source_row: 20
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Coordinatore di progetto
+    en: Project Coordinator
+  Titolo:
+    it: NEOLAiA – Transforming Regions for an Inclusive Europe
+    en: NEOLAiA – Transforming Regions for an Inclusive Europe
+  Acronimo:
+    it: 'NEOLAiA'
+    en: 'NEOLAiA'
+  Descrizione:
+    it: 'NEOLAiA, Alleanza di Università Europee che trasforma le regioni per un’Europa inclusiva, è stata selezionata come una delle nuove alleanze finanziate nell’ambito del bando “European Universities 2023”. Con oltre 30 consorzi partecipanti e solo 7 finanziati, questo risultato è una chiara testimonianza del duro lavoro delle 9 università partner, guidate in questa proposta di progetto per il 2023 dall’Università di Jaén. NEOLAiA è il risultato dell’impegno costante delle università partner a favore di una strategia di collaborazione istituzionale a lungo termine che definirà il futuro dell’alleanza per i prossimi 10 anni. Il successo ottenuto nel bando dell’Iniziativa “European Universities” rappresenta un’ulteriore iniziativa di NEOLAiA volta a rafforzare la propria strategia di cooperazione e le proprie strutture di collaborazione. Ciò consentirà l’attuazione delle azioni previste dal piano di lavoro del progetto.NEOLAiA è composta da nove giovani università europee: l’Università
+      di Ostrava (Repubblica Ceca), l’Università “Ștefan cel Mare” di Suceava (Romania), l’Università di Bielefeld (Germania), l’Università statale di scienze applicate di Siauliai (Lituania), l’Università di Örebro (Svezia), l’Università di Salerno (Italia), l’Università di Tours (Francia), l’Università di Nicosia (Cipro) e l’Università di Jaén (Spagna), che coordina il gruppo. Si tratta di università di medie o piccole dimensioni, impegnate nel proprio contesto sociale ed economico, che occupano una posizione di rilievo nelle classifiche, in particolare in quelle che analizzano il posizionamento delle giovani università, come “THE Young Universities”.L’obiettivo di NEOLAiA è quello di avere un impatto duraturo sulla strategia e sulla struttura delle università partner. Durante il periodo iniziale di quattro anni finanziato dal bando «European Universities», NEOLAiA amplierà la cooperazione raggiunta finora tra le università partner, istituendo strutture di collaborazione e di governance
+      sostenibili e incorporando nuovi meccanismi interni di coordinamento legati alle nuove forme giuridiche disponibili a livello europeo. Il consorzio amplierà inoltre le proprie attività per includere la didattica innovativa, la ricerca interuniversitaria, l’imprenditorialità, la diversità sociale e l’inclusione in un contesto digitale. Inoltre, NEOLAiA consentirà alle università partner di promuovere una cittadinanza regionale partecipativa, mobilitando i cittadini europei laddove la partecipazione è più necessaria, in particolare nelle regioni non metropolitane lontane dai principali centri decisionali europei.Il motto di NEOLAiA è “Trasformare le regioni per un’Europa inclusiva”. Il consorzio è strutturato attorno a 10 pacchetti di lavoro che definiscono le aree di gestione dell’alleanza, tra cui mobilità, insegnamento e apprendimento, impatto della ricerca a livello regionale, imprenditorialità, diversità e inclusione, interculturalità e plurilinguismo, trasformazione digitale e
+      sostenibilità/diffusione delle azioni del progetto. L’obiettivo è quello di creare una struttura di risorse che faciliti le sinergie in questi ambiti e migliori la posizione e l’efficacia del consorzio nel medio e lungo termine.'
+    en: 'NEOLAiA, our Alliance of European Universities transforming Regions for an Inclusive Europe, has been selected as one of the new funded alliances in the European Universities 2023 call. With over 30 consortia participating and only 7 funded, this achievement is a clear evidence of the hard work of the 9 partner universities, led in this project proposal for 2023 by the University of Jaén. NEOLAiA is the result of the partner universities’ sustained commitment to a long-term institutional collaboration strategy that will shape the future of the alliance for the next 10 years. The success in the European Universities Initiative call is another initiative by NEOLAiA aimed at strengthening its cooperation strategy and collaboration structures. It will enable the implementation of the project work plan’s actions.NEOLAiA is composed of nine young European universities: the University of Ostrava (Czech Republic), “Ștefan cel Mare”  University of Suceava (Romania), the University of Bielefeld
+      (Germany), Siauliai State University of Applied Sciences (Lithuania), the University of Orebro (Sweden), the University of Salerno (Italy), the University of Tours (France), the University of Nicosia (Cyprus), and the University of Jaén (Spain), which coordinates the group. These universities are of medium or small size, committed to their social and economic environment, and have a prominent position in rankings, particularly those analyzing the positioning of young universities, such as “THE Young Universities.”NEOLAiA’s goal is to have a lasting impact on the partner universities’ strategy and structure. During the initial four-year period funded by the European Universities call, NEOLAiA will expand upon the cooperation achieved thus far among the partner universities by establishing sustainable collaboration and governance structures and incorporating new coordination internal mechanisms related with new legal forms available at the European level. The consortium will also broaden
+      its activities to include innovative teaching, cross-university research, entrepreneurship, societal diversity and inclusion within a digital environment. Additionally, NEOLAiA will enable partner universities to drive participative regional citizenship, mobilizing Europeans where participation is most needed, particularly in non-metropolitan regions far from Europe’s main decision-making centers.'
+  keywords:
+    it: diversity and inclusion, mobility to strengthen European citizenship and digital transformation
+    en: diversity and inclusion, mobility to strengthen European citizenship and digital transformation
+  Periodo:
+    it: Gennaio 2024 - Dicembre 2027
+    en: January 2024 - December 2027
+  Inizio:
+    it: 01/01/2024
+    en: 01/01/2024
+  Fine:
+    it: 31/12/2027
+    en: 31/12/2027
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: In corso
+    en: Ongoing
+  Programme:
+    it: Erasmus+
+    en: Erasmus+
+  Tipo di finanziamento:
+    it: Programmi di formazione da bandi europei e internazionali/esteri
+    en: Training programmes funded by European and international/foreign calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: 1.585.254,00
+    en: 1.585.254,00
+  Programme Details:
+    it: 'Erasmus+ – European Universities 2023 Call (Budget totale consorzio: € 14.398.401,00; quota UNISA: € 1.585.254,00)'
+    en: 'Erasmus+ – European Universities 2023 Call (Budget totale consorzio: € 14.398.401,00; quota UNISA: € 1.585.254,00)'
+  Partner: 'University of Jaén (Spain) (coordinator) | University of Ostrava (Czech Republic) | Stefan cel Mare University of Suceava (Romania) | University of Bielefeld (Germany) | Siauliai State University of Applied Sciences (Lithuania) | University of Orebro (Sweden) | University of Salerno (Italy) | University of Tours (France) | University of Nicosia (Cyprus)'
+  Link:
+    it:
+    - label: Project Website
+      url: https://neolaiacampus.eu/
+    - label: Call
+      url: https://erasmus-plus.ec.europa.eu/projects/search/details/101124794
+    - label: Team NEOLAiA UNISA
+      url: https://neolaia.unisa.it/
+    - label: Open Science Portal
+      url: https://openscience.neolaiacampus.eu/
+    en:
+    - label: Website
+      url: https://neolaiacampus.eu/
+    - label: EU funded project
+      url: https://erasmus-plus.ec.europa.eu/projects/search/details/101124794
+    - label: NEOLAiA UNISA Team
+      url: https://neolaia.unisa.it/
+    - label: Open Science Portal
+      url: https://openscience.neolaiacampus.eu/
+  logos:
+    progetto: /assets/media/aaf6c0901932fc-svk-neolaia-logo-1.png
+    partner:
+      #- /assets/media/Erasmus_Logo-768x220.png
+      #- /assets/media/1d7139d6fabe3e-pngegg.png
+      - /assets/media/EN_co_fundedvertical_RGB_Monochrome.png
+      
+     
+  
+- id: librert-portable-heterogeneous-real-time-programming-for-the-embedded-computing-continuum
+  source_row: 21
+  Responsabile:
+    it: Cosenza Biagio
+    en: Cosenza Biagio
+  Ruolo:
+    it: Coordinatore del progetto
+    en: Project Coordinator
+  Titolo:
+    it: LibreRT – Portable Heterogeneous Real-time Programming for the Embedded Computing Continuum
+    en: LibreRT – Portable Heterogeneous Real-time Programming for the Embedded Computing Continuum
+  Acronimo:
+    it: 'LibreRT'
+    en: 'LibreRT'
+  Descrizione:
+    it: I paradigmi emergenti dell’Industrial IoT e dell’edge computing, insieme al crescente interesse per applicazioni quali l’apprendimento automatico e l’elaborazione delle immagini, hanno aumentato drasticamente la domanda di sistemi embedded che siano, da un lato, altamente reattivi e in grado di gestire requisiti in tempo reale e, dall’altro, in grado di fornire una maggiore potenza di calcolo.In particolare, i sistemi embedded eterogenei dotati di GPU a basso consumo sono ormai onnipresenti e si trovano in ambiti che spaziano dai dispositivi indossabili e dal mobile computing ai sistemi automobilistici. Si prevede che le architetture eterogenee si diffonderanno presto tra i sistemi embedded, dai sistemi micro-edge con CPU e GPU a bassissimo consumo, fino ai sistemi deep-edge e meta-edge più grandi e potenti destinati all’industria automobilistica.Tuttavia, non esistono soluzioni software di sistema portabili in termini di modelli di programmazione, compilatori e sistemi operativi
+      in grado di rivolgersi in modo efficiente a tutti i dispositivi nel continuum computazionale dei sistemi embedded. Il progetto LibreRT mira a fornire uno stack software di sistema portatile, in grado di garantire elaborazioni altamente reattive, in tempo reale e ad alto throughput per il continuum computazionale embedded.Nello specifico, LibreRT propone un modello di programmazione basato su SYCL con estensioni per il tempo reale, ad esempio con una pianificazione basata sulle priorità per CPU e GPU con supporto alla preempizione, nonché il calcolo approssimativo, che supporta tecniche all’avanguardia di precisione mista e di esecuzione dei kernel GPU. Il modello di programmazione LibreRT si basa sulla moderna semantica del C++ e su sistemi di runtime avanzati ed è in grado di supportare le GPU embedded. Per quanto riguarda il sistema operativo, LibreRT punterà ai dispositivi micro-edge con Miosix, un sistema operativo con maggiore reattività e supporto avanzato per la pianificazione;
+      i dispositivi deep-edge e meta-edge si affideranno a una distribuzione Linux più tradizionale.Infine, un livello di autotuning introdurrà metodi adattivi e auto-ottimizzati che regolano la precisione dell’approssimazione per soddisfare i vincoli in tempo reale. In termini di indicatori chiave di prestazione (KPI), il progetto mira a fornire scheduler con latenza di preempizione.
+    en: The emerging paradigms of Industrial IoT and edge computing, as well as the increasing interest in applications such as machine learning and image processing, have drastically increased the demand for embedded systems that are, on one hand, highly responsive and capable to handle real-time requirements, while, on the other hand, can deliver higher computational power.In particular, heterogeneous embedded systems with low-power GPUs have become ubiquitous and can be found in domains ranging from wearable devices and mobile computing, to automotive systems. It is expected that heterogeneous architectures will soon become widespread among embedded systems, from micro-edge systems with ultra-low power CPUs and GPUs, to larger, more powerful deep- and meta-edge systems for the automotive industry.However, there are no portable system software solutions in terms of programming models, compilers and operating systems, that can efficiently target all devices in the embedded systems computing
+      continuum. The LibreRT project aims at providing a portable system software stack, which is capable to deliver highly responsive, real-time and high-throughput computation for the embedded computing continuum.Specifically, LibreRT propose a SYCL-based programming model with extensions for real-time, e.g., with priority-based scheduling for CPU and GPU with preemption support, as well as approximate computing, which supports state-of-the-art mixed precision and GPU kernel perforation techniques. The LibreRT programming model builds on modern C++ semantics and advanced runtime systems, and is capable to target embedded GPUs. For the Operating System, LibreRT will target micro-edge devices with Miosix, an OS with higher responsivity and advanced scheduling support; deep- and meta-edge devices will rely on more traditional Linux distribution.Finally, an autotuning layer will introduce adaptive, self-tuned methods that tune the approximation accuracy to meet the real-time constraints. In
+      terms of Key Performance Indicators, the project aims at delivering schedulers with preemption latency.
+  keywords:
+    it: Industrial IoT, edge computing, GPU
+    en: Industrial IoT, edge computing, GPU
+  Periodo:
+    it: 28 Settembre 2023 - 28 Settembre 2025
+    en: 28 September 2023 - 28 September 2025
+  Inizio:
+    it: 28/09/2023
+    en: 28/09/2023
+  Fine:
+    it: 28/09/2025
+    en: 28/09/2025
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: PRIN (MUR)
+    en: PRIN (MUR)
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Finanziatore:
+    it: MUR – Ministero dell'Università e della Ricerca
+    en: MUR – Ministero dell'Università e della Ricerca
+  Importo (euro):
+    it: 100.480 euro
+    en: 100.480 euro
+  Programme Details:
+    it: PRIN 2022 (MUR)
+    en: PRIN 2022 (MUR)
+  Partner:
+    it: Università degli Studi di Salerno | Politecnico di Milano
+    en: Università degli Studi di Salerno | Politecnico di Milano
+  Link:
+    it:
+    - label: Website
+      url: https://librert.di.unisa.it/
+    en:
+    - label: Website
+      url: https://librert.di.unisa.it/
+  logos:
+    progetto: /assets/media/c3d209fe6e0441-logo-librert-2.png
+    partner:
+      - /assets/media/d4338e80706013-mur-logo.png
+      - /assets/media/44583057a10036-italy-1.png
+
+
+- id: cs-aware-next-dynamic-cybersecurity-management-for-organisations-and-local-regional-networks
+  source_row: 22
+  Responsabile:
+    it: Vittorio Scarano e Carmine Spagnuolo
+    en: Vittorio Scarano e Carmine Spagnuolo
+  Ruolo:
+    it: Partner 
+    en: Partner
+  Titolo:
+    it: CS-AWARE-NEXT – Dynamic Cybersecurity Management for Organisations and Local/Regional Networks
+    en: CS-AWARE-NEXT – Dynamic Cybersecurity Management for Organisations and Local/Regional Networks
+  Acronimo:
+    it: 'CS-AWARE-NEXT'
+    en: 'CS-AWARE-NEXT'
+  Descrizione:
+    it: CS-AWARE-NEXT mira a fornire le migliori capacità di gestione della sicurezza informatica alle organizzazioni e alle reti locali/regionali. Queste organizzazioni e reti operano in un contesto di sicurezza informatica altamente dinamico e sono tenute a conformarsi alla legislazione europea vigente, come la Direttiva sulla sicurezza delle reti e dell’informazione (NIS). L’approccio di queste organizzazioni alla sicurezza informatica deve diventare sempre più dinamico e collaborativo, basandosi su una consapevolezza condivisa delle potenziali problematiche di sicurezza informatica rilevanti per le organizzazioni e le reti in questione.Per raggiungere questo obiettivo, CS-AWARE-NEXT ha individuato diverse aree chiave su cui concentrarsi:(a) Migliore supporto alle politiche organizzative per consentire alle organizzazioni di affrontare meglio la natura dinamica della sicurezza informatica.(b) Cooperazione e collaborazione significativamente rafforzate all’interno dell’organizzazione e
+      con attori esterni, quali quelli della catena di approvvigionamento locale/regionale.(c) Migliore integrazione delle informazioni sulle minacce nella gestione operativa della sicurezza informatica, utilizzando approcci e tecniche innovative basate sull’intelligenza artificiale.(d) Un notevole miglioramento del ripristino di emergenza e della continuità operativa, integrato nella gestione operativa della sicurezza informatica.(e) Raccolta di prove di alto livello e condivisione delle informazioni con gli attori rilevanti all’interno del quadro europeo multilivello per la sicurezza informatica.(f) Maggiore capacità delle organizzazioni di valutare il proprio livello di sicurezza rispetto ad altri attori rilevanti attraverso attività di benchmarking e profilazione.CS-AWARE-NEXT si basa sulle funzionalità di sensibilizzazione, condivisione delle informazioni sulla sicurezza informatica e autoriparazione della piattaforma CS-AWARE, sviluppata durante l’omonimo progetto H2020. L’integrazione
+      delle funzionalità avanzate di CS-AWARE-NEXT consentirà alle organizzazioni e alle reti di approvvigionamento da esse dipendenti di utilizzare in modo molto più efficace ed efficiente le piattaforme di sicurezza informatica come CS-AWARE, a supporto delle loro operazioni quotidiane nella gestione dei rischi e degli incidenti di sicurezza informatica.
+    en: CS-AWARE-NEXT aims to provide the best cybersecurity management capabilities to organizations and local/regional networks. These organizations and networks operate in a highly dynamic cybersecurity environment and are required to comply with prevailing European legislation, such as the Network and Information Security (NIS) Directive. The way these organizations approach cybersecurity must become increasingly dynamic and collaborative, relying on a shared awareness of potential cybersecurity issues relevant to the organizations and networks in question.To achieve this goal, CS-AWARE-NEXT has identified several key areas of focus:(a) Improved support for organizational policies to enable organizations to better address the dynamic nature of cybersecurity.(b) Significantly enhanced cooperation/collaboration within the organization and with external actors, such as those in the local/regional supply chain.(c) Better integration of threat intelligence into operational cybersecurity management
+      using innovative AI approaches and techniques.(d) Greatly improved disaster recovery/business continuity, integrated into cybersecurity operational management.(e) High-level evidence collection and information sharing with relevant actors within the European multi-level cybersecurity framework.(f) Enhanced capability for organizations to assess their security posture compared to other relevant actors through benchmarking and profiling activities.CS-AWARE-NEXT builds on the awareness, cybersecurity information sharing, and self-healing capabilities of the CS-AWARE platform, developed during the H2020 project of the same name. The integration of CS-AWARE-NEXT’s advanced functionalities will enable organizations and dependent supply networks to be much more effective and efficient in their use of cybersecurity platforms like CS-AWARE, supporting their daily operations in risk and cybersecurity incident management.
+  keywords:
+    it: ''
+    en: ''
+  Periodo:
+    it: 2022 - 2025
+    en: 2022 - 2025
+  Inizio:
+    it: 01/09/2022
+    en: 01/09/2022
+  Fine:
+    it: 30/09/2025
+    en: 30/09/2025
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Horizon Europe
+    en: Horizon Europe
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi europei e internazionali/esteri
+    en: Funding from European and international/foreign calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: 205 000,00
+    en: 205 000,00
+  Programme Details:
+    it: Horizon Europe
+    en: Horizon Europe
+  Partner:
+    it: Oulun Yliopisto (Università di Oulu) (Finlandia) (Coordinator) | Politecnico di Milano (Italia) | CeRICT - Centro Regionale Information e Communication Technology SCARL (Italia) | Datrix S.p.A. (Italia)• 3rdPlace S.r.l. (Italia) | CeSViTer Consulting S.r.l. (Italia) | Focus Europe ETS - Rete dei Territori Europei (Italia)| Consorzio per l'Area di Sviluppo Industriale (ASI) di Foggia (Italia)| Fujitsu Technology Solutions (Luxembourg) SA (Lussemburgo)| Innovative Secure Technologies IKE (InnoSec) (Grecia)| Open Technology Services AE (OTS) (Grecia)• Dimos Lariseon - Comune di Larissa (Grecia) | DEYAL - Municipal Water and Sewerage Company of Larissa (Grecia)• 5th Ygionomiki Periferia Thessalias & Stereas Elladas (Grecia)• Wise & Munro (Paesi Bassi)• Österreichische Computer Gesellschaft (OCG) (Austria)• Universität Wien - Università di Vienna (Austria)• CS-Aware Corporation OÜ (Estonia) | Softwarefirmaet Rhea ApS (Danimarca)
+    en: Oulun Yliopisto (Università di Oulu) (Finlandia) (Coordinator)| Politecnico di Milano (Italia) | CeRICT - Centro Regionale Information e Communication Technology SCARL (Italia)| Datrix S.p.A. (Italia)• 3rdPlace S.r.l. (Italia) | CeSViTer Consulting S.r.l. (Italia) | Focus Europe ETS - Rete dei Territori Europei (Italia) |Consorzio per l'Area di Sviluppo Industriale (ASI) di Foggia (Italia)| Fujitsu Technology Solutions (Luxembourg) SA (Lussemburgo)| Innovative Secure Technologies IKE (InnoSec) (Grecia)| Open Technology Services AE (OTS) (Grecia)• Dimos Lariseon - Comune di Larissa (Grecia)| DEYAL - Municipal Water and Sewerage Company of Larissa (Grecia)• 5th Ygionomiki Periferia Thessalias & Stereas Elladas (Grecia)• Wise & Munro (Paesi Bassi)• Österreichische Computer Gesellschaft (OCG) (Austria)• Universität Wien - Università di Vienna (Austria)• CS-Aware Corporation OÜ (Estonia) | Softwarefirmaet Rhea ApS (Danimarca)
+ 
+  Link:
+    it:
+      - label: Website
+        url: https://www.cs-aware-next.eu/
+      - label: Scheda progetto CORDIS
+        url: https://cordis.europa.eu/project/id/101069543
+    en:
+      - label: Website
+        url: https://www.cs-aware-next.eu/
+      - label: CORDIS Project Page
+        url: https://cordis.europa.eu/project/id/101069543
+  
+  logos:
+    progetto: /assets/media/d1da86e22d05be-cs-aware.png
+    partner:
+      - /assets/media/df2f71422c7439-logo-horizon.jpg
+      - /assets/media//eu_flag.jpg
+
+- id: paun-urban-archaeological-park-of-naples-ripa-paun-or4-fruizione-immersiva-e-sostenibile
+  source_row: 23
+  Responsabile:
+    it: Alberto Negro e Vittorio Scarano
+    en: Alberto Negro e Vittorio Scarano
+  Ruolo:
+    it: Partner / Unità di ricerca
+    en: Partner / Research Unit
+  Titolo:
+    it: 'PAUN – Urban Archaeological Park of Naples: OR4-Fruizione Immersiva e Sostenibile'
+    en: 'PAUN – Urban Archaeological Park of Naples: OR4-Fruizione Immersiva e Sostenibile'
+  Acronimo:
+    it: 'PAUN'
+    en: 'PAUN'
+  Descrizione:
+    it: L’obiettivo di questo OR è lo studio delle metodologie e tecnologie di fruizione immersiva e sostenibile. Lo scopo è quello di cercare di valorizzare al meglio i contenuti relativi al Parco Archeologico Urbano di Piazza Municipio coniugando immersività, interazione con gli utenti, coinvolgimento e collaborazione tra i visitatori, con la sostenibilità della visita e della fruizione da parte delle strutture e dell’intero Parco.La fruizione immersiva e coinvolgente dei contenuti saranno basate su un ambiente integrato dove i visitatori del Parco potranno usare diverse tecnologie di Realtà Virtuale (Visori stereoscopici see-through) insieme a tecnologie di Realtà Aumentata e di interazione su interfacce haptic, in modo che tutte le esperienze siano legate insieme da un filo conduttore che permetterà al visitatore di rivisitare diversi ambienti con modalità diverse, sfruttando sia la collaborazione tra utenti diversi (in Realtà aumentata) che tecniche basate su “videogiochi seri” (serious
+      games).Le tecnologie di fruizione immersiva che verranno sperimentate saranno collegate ad un meccanismo di monitoraggio per il rilevamento delle performances che faciliti la gestione del Parco.
+    en: The objective of this Research Project is to study methodologies and technologies for immersive and sustainable experiences. The goal is to make the best possible use of the content related to the Piazza Municipio Urban Archaeological Park by combining immersion, user interaction, visitor engagement and collaboration with the sustainability of the visit and the use of the facilities and the entire Park.The immersive and engaging experience of the content will be based on an integrated environment where Park visitors can use various Virtual Reality technologies (see-through stereoscopic headsets) alongside Augmented Reality technologies and haptic interfaces, so that all experiences are linked by a common thread that will allow visitors to revisit different environments in various ways, leveraging both collaboration among different users (in Augmented Reality) and techniques based on “serious games.”The immersive technologies to be tested will be linked to a performance-tracking monitoring
+      system designed to facilitate the management of the park.
+  keywords:
+    it: Virtual Reality , Augmented Reality, serious games, Cultural Heritage
+    en: Virtual Reality , Augmented Reality, serious games, Cultural Heritage
+  Periodo:
+    it: 2018 - 2022
+    en: 2018 - 2022
+  Inizio:
+    it: 15/02/2018
+    en: 15/02/2018
+  Fine:
+    it: 15/08/2020
+    en: 15/08/2020
+  Proroga:
+    it: 28/02/2022
+    en: 28/02/2022
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Campania ERDF Operational Programme 2014–2020
+    en: Campania ERDF Operational Programme 2014–2020
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi regionali, comunali ed enti locali
+    en: Funding from regional, municipal and local authority calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: ''
+    en: ''
+  Programme Details:
+    it: POR Campania FESR 2014–2020 (Asse I, Obiettivo Specifico 1.2, Azione 1.2.2)
+    en: POR Campania FESR 2014–2020 (Asse I, Obiettivo Specifico 1.2, Azione 1.2.2)
+  Partner:
+    it: Distretto ad Alta Tecnologia per i Beni Culturali DATABENC | Università degli Studi di Salerno
+    en: Distretto ad Alta Tecnologia per i Beni Culturali DATABENC | Università degli Studi di Salerno
+  Link:
+    it:
+      - label: Website
+        url: https://paun.databenc.it/project/or4-fruizione-immersiva-e-sostenibile/#1605606782671-3de1a44a-8e99
+    en:
+      - label: Website
+        url: https://paun.databenc.it/project/or4-fruizione-immersiva-e-sostenibile/#1605606782671-3de1a44a-8e99
+  logos:
+    progetto: /assets/media/paun-ripa.jpg
+    partner:
+      - /assets/media/55b7222876502a-loghi-pon2.png
+      - /assets/media/44583057a10036-italy-1.png
+
+- id: route-to-pa-raising-open-and-user-friendly-transparency-enabling-technologies-for-public-administrations
+  source_row: 24
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Coordinatore Progetto
+    en: Project Coordinator
+  Titolo:
+    it: ROUTE-TO-PA – Raising Open and User-friendly Transparency-Enabling Technologies fOr Public Administrations
+    en: ROUTE-TO-PA – Raising Open and User-friendly Transparency-Enabling Technologies fOr Public Administrations
+  Acronimo:
+    it: 'ROUTE-TO-PA'
+    en: 'ROUTE-TO-PA'
+  Descrizione:
+    it: 'ROUTE-TO-PA è un progetto di innovazione multidisciplinare che, combinando competenze e ricerca nei settori dell’e-government, dell’informatica, delle scienze dell’apprendimento e dell’economia, mira a migliorare l’impatto, sui cittadini e all’interno della società, delle piattaforme tecnologiche basate sulle TIC a favore della trasparenza.ROUTE-TO-PA ritiene che le tecnologie dell’informazione e della comunicazione per la trasparenza debbano migliorare il coinvolgimento dei cittadini, consentendo loro di interagire socialmente sui dati aperti, creando o aderendo a comunità online esistenti che condividono interessi comuni e discutono questioni rilevanti per la politica locale, l’erogazione dei servizi e la regolamentazione; inoltre, ROUTE-TO-PA mira a coinvolgere i cittadini in misura maggiore fornendo una comprensione solida e più olistica della trasparenza, sostenendo le iniziative di trasparenza di nuova generazione basate sui dati aperti e garantendo che i dati pubblicati siano
+      quelli di valore per i cittadini, con una visualizzazione personalizzata in diverse forme per i diversi segmenti di cittadini e del pubblico in base ai loro profili, al fine di facilitare una migliore comprensione.ROUTE-TO-PA fornirà piattaforme ICT innovative e coinvolgenti, già collaudate, per garantire un accesso ai dati aperti a misura di cittadino, consapevole ed efficace, offrendo una facile comprensione dei dati aperti messi a disposizione dalle amministrazioni pubbliche e favorendo la collaborazione sociale su di essi.Gli obiettivi di ROUTE-TO-PA sono: (1) sviluppare una Piattaforma Sociale per i Dati Aperti (SPOD) che consenta interazioni sociali tra gli utenti dei dati aperti e tra questi ultimi e i dati governativi; (2) realizzare un insieme di strumenti per il potenziamento della trasparenza (TET) come estensioni delle principali piattaforme di dati aperti esistenti; e (3) elaborare una serie di raccomandazioni (GUIDE) come guida alle buone pratiche per i fornitori di dati
+      aperti, al fine di raggiungere una trasparenza di qualità superiore attraverso i dati aperti. Gli obiettivi vengono implementati, testati e sperimentati in un contesto reale, con almeno 5 studi pilota in cinque diversi paesi europei.'
+    en: 'ROUTE-TO-PA is a multidisciplinary innovation project, that, by combining expertise and research in the fields of e-government, computer science, learning science and economy, is aiming at improving the impact, towards citizens and within society, of ICT-based technology platforms for transparency.ROUTE-TO-PA envisions that Information and Communication Technologies for Transparency must improve the engagement of citizens by making them able to socially interact over open data, by forming or joining existing online communities that share common interest and discuss common issues of relevance to local policy, service delivery, and regulation; moreover, ROUTE-TO-PA aims at engaging citizens to a higher degree by providing a robust and more holistic understanding of transparency, by underpinning the next generation open-data based transparency initiatives, ensuring that published data are those of value to citizens, with a personalized view in different forms to different segments
+      of the citizens and public based on their profiles for facilitate better understanding.ROUTE-TO-PA will deliver the experimented innovative and engaging ICT platforms to ensure citizen-friendly, conscious, and effective access to open-data, by offering easy understanding of, and social collaboration on, open data offered by PAs.The objectives of Route-To-PA are: (1) develop a Social Platform for Open Data (SPOD) enabling social interactions among open data users and between open data users and government data ; (2) build Transparency-Enhancing Toolset (TET) as extensions for existing major Open Data Platforms; and (3) develop a set of recommendations (GUIDE) as good practice guide for open data publishers for achieving higher quality transparency through open data. The objectives are deployed, tested and experimented in a real setting, with at least 5 pilot studies in five different European countries.'
+  keywords:
+    it: Open Data, Co-creation, ICT platform
+    en: Open Data, Co-creation, ICT platform
+  Periodo:
+    it: 2015 - 2018
+    en: 2015 - 2018
+  Inizio:
+    it: 01/02/2015
+    en: 01/02/2015
+  Fine:
+    it: 31/05/2018
+    en: 31/05/2018
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Horizon 2020
+    en: Horizon 2020
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi europei e internazionali/esteri
+    en: Funding from European and international/foreign calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: 579.344,29
+    en: 579.344,29
+  Programme Details:
+    it: Horizon 2020
+    en: Horizon 2020
+  Partner:
+    it: ENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS (France) | ANDRIESSEN JEFFREY ELBERTUS BARTHOLOMEUS (Netherlands) | UNIVERSITY OF GALWAY (Irland) | SZKOLA GLOWNA HANDLOWA W WARSZAWIE (Poland) | UNIVERSITEIT UTRECHT (Netherlands) | ANCITEL SPA (Italy) | ORTELIO LTD (United Kingdom) | GEMEENTE DEN HAAG (Netherlands) | DUBLIN CITY COUNCIL (Ireland) | COMUNE DI PRATO (Italy) | OPEN KNOWLEDGE FOUNDATION LBG (United Kingdom)
+    en: ENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS (France) | ANDRIESSEN JEFFREY ELBERTUS BARTHOLOMEUS (Netherlands) | UNIVERSITY OF GALWAY (Irland) | SZKOLA GLOWNA HANDLOWA W WARSZAWIE (Poland) | UNIVERSITEIT UTRECHT (Netherlands) | ANCITEL SPA (Italy) | ORTELIO LTD (United Kingdom) | GEMEENTE DEN HAAG (Netherlands) | DUBLIN CITY COUNCIL (Ireland) | COMUNE DI PRATO (Italy) | OPEN KNOWLEDGE FOUNDATION LBG (United Kingdom)
+  Link:
+    it:
+      - label: Scheda progetto CORDIS
+        url: https://cordis.europa.eu/project/id/645860
+      - label: Codice progetto GitHub
+        url: https://github.com/routetopa
+    en:
+      - label: CORDIS Project Page
+        url: https://cordis.europa.eu/project/id/645860
+      - label: GitHub project code
+        url: https://github.com/routetopa
+  logos:
+    progetto: /assets/media/ead6e6e9ee6cd8-rtpa.png
+    partner:
+      - /assets/media/053d8f43069b88-logo-h2020.jpg
+      
+- id: fruizione-condivisa-risorse-culturali
+  source_row: ''
+  Responsabile:
+    it: ''
+    en: ''
+  Ruolo:
+    it: Coordinatore del progetto
+    en: Project Coordinator
+  Titolo:
+    it: Fruizione condivisa di risorse culturali sul WWW
+    en: Shared Access to Cultural Resources on the WWW
+  Acronimo:
+    it: ''
+    en: ''
+  Descrizione:
+    it: Il progetto riguarda la progettazione di un sistema per la condivisione di commenti su risorse culturali disponibili sul World Wide Web (WWW). L'iniziativa mira a favorire la fruizione condivisa del patrimonio culturale attraverso strumenti digitali che consentano agli utenti di interagire con le risorse e condividere osservazioni e contributi.
+    en: The project concerns the design of a system for sharing comments on cultural resources available on the World Wide Web (WWW). The initiative aims to promote the shared use of cultural heritage through digital tools that allow users to interact with resources and share observations and contributions.
+  keywords:
+    it: Cultural Heritage, World Wide Web, Collaborative Systems
+    en: Cultural Heritage, World Wide Web, Collaborative Systems
+  Periodo:
+    it: '2014–2015'
+    en: '2014–2015'
+  Inizio:
+    it: 15/06/2014
+    en: 15/06/2014
+  Fine:
+    it: 14/06/2015
+    en: 14/06/2015
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Fondi regionali
+    en: Regional Funds
+  Tipo di finanziamento:
+    it: Finanziamento regionale
+    en: Regional funding
+  Finanziatore:
+    it: Regione Campania
+    en: Campania Region
+  Importo (euro):
+    it: '8000'
+    en: '8000'
+  Programme Details:
+    it: Progetto finanziato nell'ambito della Legge Regionale n. 5/2002. Fondi regionali richiesti nel 2008 e assegnati nel 2015.
+    en: Project funded under Regional Law No. 5/2002. Regional funds requested in 2008 and awarded in 2015.
+  Partner:
+    it: ''
+    en: ''
+  Link:
+    it:
+    en:
+  logos:
+    progetto: 
+    partner:
+      - /assets/media/8098704b0dd693-logo-mur-1.png
+      - /assets/media/c39abf28c127ce-italy.png
+
+- id: tocai-knowledge-oriented-technologies-for-business-clustering-on-the-internet
+  source_row: 25
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Partner
+    en: Partner
+  Titolo:
+    it: TOCAI – Knowledge-oriented Technologies for Business Clustering on the Internet
+    en: TOCAI – Knowledge-oriented Technologies for Business Clustering on the Internet
+  Acronimo:
+    it: 'TOCAI'
+    en: 'TOCAI'
+  Descrizione:
+    it: Il progetto intende studiare e sviluppare soluzioni innovative che garantiscano valore per il territorio e per i beni culturali e paesaggistici che insistono su di esso e nello stesso tempo rendano la risposta di quella risorsa unica, mediante l’utilizzo delle nuove tecnologie. I principali obiettivi del progetto si possono riassumere nello studio e prototipazione di una innovativa architettura ICT - cloud, mobile e web based – che, anche grazie alla declinazione del paradigma “Internet of Things”, consenta di fornire “intelligenza” ad un dato contesto. Data l’eterogeneità e molteplicità degli scenari e degli ambiti in cui la piattaforma CHIS è applicabile, risulterà necessario definire quelli che sono i requisiti richiesti ad un dato spazio per potere essere considerato “smart”, requisiti che si tradurranno poi in specifiche realizzative per la piattaforma informatica
+    en: The project aims to study and develop innovative solutions that create value for the local area and its cultural and landscape heritage, while at the same time leveraging new technologies to make the most of this unique resource. The main objectives of the project can be summarized as the study and prototyping of an innovative ICT architecture—cloud, mobile, and web-based—which, thanks in part to the application of the “Internet of Things” paradigm, enables the provision of “intelligence” to a given context. Given the diversity and variety of scenarios and contexts in which the CHIS platform can be applied, it will be necessary to define the requirements a given space must meet to be considered “smart”—requirements that will then translate into implementation specifications for the IT platform.
+  keywords:
+    it: Cultural Heritage, Internet of Things
+    en: Cultural Heritage, Internet of Things
+  Periodo:
+    it: '2006'
+    en: '2006'
+  Inizio:
+    it: 24/07/2006
+    en: 24/07/2006
+  Fine:
+    it: 23/07/2009
+    en: 23/07/2009
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: MIUR
+    en: MIUR
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Finanziatore:
+    it: MIUR – Ministero dell'Istruzione, dell'Università e della Ricerca
+    en: MIUR – Ministero dell'Istruzione, dell'Università e della Ricerca
+  Importo (euro):
+    it: ''
+    en: ''
+  Programme Details:
+    it: MIUR – Progetto di Ricerca Nazionale
+    en: MIUR – Progetto di Ricerca Nazionale
+  Partner:
+    it: Consorzio nazionale TOCAI | Università degli Studi di Salerno
+    en: Consorzio nazionale TOCAI | Università degli Studi di Salerno
+  Link:
+    it:
+      - label: TOCAI.IT – Consorzio Interuniversitario Nazionale per l'Informatica (CINI)
+        url: "https://consorzio-cini.it/index.php/it/progetti-naz-reg-2/197-tocai-it-tecnologie-orientate-alla-conoscenza-per-aggregazioni-di-imprese-internet"
+      - label: TOCAI – Scheda progetto ISTC-CNR
+        url: "https://www.istc.cnr.it/en/project/tocai-tecnologie-orientate-alla-conoscenza-aggregazione-di-imprese-internet-knowledge-orient"
+    en:
+      - label: TOCAI.IT – Consorzio Interuniversitario Nazionale per l'Informatica (CINI)
+        url: "https://consorzio-cini.it/index.php/it/progetti-naz-reg-2/197-tocai-it-tecnologie-orientate-alla-conoscenza-per-aggregazioni-di-imprese-internet"
+      - label: TOCAI – Scheda progetto ISTC-CNR
+        url: "https://www.istc.cnr.it/en/project/tocai-tecnologie-orientate-alla-conoscenza-aggregazione-di-imprese-internet-knowledge-orient"
+  logos:
+    progetto: 
+    partner:
+      - /assets/media/mur-logo.png
+      - /assets/media/44583057a10036-italy-1.png
+
+- id: lead-technology-enhanced-learning-and-problem-solving-discussions
+  source_row: 26
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Coordinatore Unità di Ricerca
+    en: Research Unit Coordinator
+  Titolo:
+    it: LEAD – Technology-enhanced Learning and Problem-solving Discussions
+    en: LEAD – Technology-enhanced Learning and Problem-solving Discussions
+  Acronimo:
+    it: 'LEAD'
+    en: 'LEAD'
+  Descrizione:
+    it: Il progetto LEAD si focalizza su un tipo specifico di attività cognitiva di apprendimento basato sulla soluzione di problemi collaborativi. L’obiettivo fondamentale consiste nello sviluppo di un sistema software in grado di supportare discussioni face-to-face, allo scopo di favorire l’apprendimento e la conoscenza, non solo attraverso l’utilizzo di computer, ma anche attraverso la collaborazione e la interazione fra gruppi. In questo ambito, lo sviluppo di tecniche, tecnologie e metodologie di cooperazione face-to-face (sincrone) è il ruolo della unità del Dipartimento di Informatica dell’Università di Salerno, coordinata da Vittorio Scarano. Il risultato principale è una piattaforma per lo sviluppo di sistemi cooperativi (Cooperative Face2Face Educational Environment, CoFFEE), rilasciata con licenza open-source alla comunità scientifica ed agli educatori, estensibile e programmabile.
+    en: The LEAD project focuses on a specific type of cognitive learning activity based on collaborative problem-solving. The primary objective is to develop a software system capable of supporting face-to-face discussions, with the aim of promoting learning and knowledge—not only through the use of computers, but also through collaboration and interaction among groups. In this context, the development of techniques, technologies, and methodologies for face-to-face (synchronous) collaboration is the responsibility of the unit within the Department of Computer Science at the University of Salerno, coordinated by Vittorio Scarano. The main result is a platform for the development of cooperative systems (Cooperative Face2Face Educational Environment, CoFFEE), released under an open-source license to the scientific community and educators; it is extensible and programmable.
+  keywords:
+    it: Problem-solving, Face-to-Face collaboration
+    en: Problem-solving, Face-to-Face collaboration
+  Periodo:
+    it: 2005 - 2008
+    en: 2005 - 2008
+  Inizio:
+    it: 01/11/2005
+    en: 01/11/2005
+  Fine:
+    it: 31/10/2008
+    en: 31/10/2008
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: FP6 – Sixth Framework Programme of the European Union
+    en: FP6 – Sixth Framework Programme of the European Union
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi europei e internazionali/esteri
+    en: Funding from European and international/foreign calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: ''
+    en: ''
+  Programme Details:
+    it: VI Programma Quadro (FP6-2004-IST-4)
+    en: VI Programma Quadro (FP6-2004-IST-4)
+  Partner:
+    it: Association pour la recherche et le developpement des methodes et processus industriels (Francia) | Centre national de la recherche scientifique (Francia) | Icatt interactive media B.V. (Paesi Bassi) | The University of Nottingham (Regno Unito) | Università degli Studi di Salerno (Italia) 
+    en: Association pour la recherche et le developpement des methodes et processus industriels (France) | Centre national de la recherche scientifique (France) | Icatt interactive media B.V. (Netherlands) | The University of Nottingham (United Kingdom) | University of Salerno (Italy)
+  Link:
+    it:
+      - label: CoFFEE Website
+        url: "https://sourceforge.net/p/coffee-soft/wiki-trac/CoFFEE%20Home/"
+      - label: CORDIS Project Page
+        url: "https://cordis.europa.eu/project/id/028027"
+    en:
+      - label: CoFFEE Website
+        url: "https://sourceforge.net/p/coffee-soft/wiki-trac/CoFFEE%20Home/"
+      - label: CORDIS Project Page
+        url: "https://cordis.europa.eu/project/id/028027"
+  logos:
+    progetto: /assets/media/CoFFEELogo_2010.bmp
+    partner:
+      - /assets/media/FP6-logo.jpg
+      - /assets/media/754a3ffe91a61d-eu.png
+
+
+- id: white-web-for-handicap-integrated-training-environment
+  source_row: 27
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Partner
+    en: Partner
+  Titolo:
+    it: WHITE – Web for Handicap Integrated Training Environment
+    en: WHITE – Web for Handicap Integrated Training Environment
+  Acronimo:
+    it: WHITE
+    en: WHITE
+  Descrizione:
+    it: |
+      WHITE – Web for Handicap Integrated Training Environment è un progetto finanziato dall'Unione Europea, finalizzato a migliorare i sistemi di istruzione e formazione affinché includano le persone con disabilità fisiche, in particolare persone ipovedenti e persone con disabilità agli arti superiori o difficoltà motorie.
+
+      La proposta, nell'ambito della formazione professionale, si inserisce nel quadro delle iniziative europee per promuovere l'integrazione sociale delle persone svantaggiate e delle persone con disabilità, anche attraverso l'utilizzo delle tecnologie dell'informazione e della comunicazione (ICT) e di Internet. In particolare, il progetto intende coinvolgere il maggior numero possibile di soggetti operanti nel settore della formazione, pubblici e privati, nella costruzione di un sistema territoriale integrato per una formazione professionale realmente inclusiva. A tal fine, partecipano all'iniziativa anche rappresentanti di associazioni di categoria, organizzazioni di volontariato e autorità sanitarie locali.
+
+      Gli obiettivi generali del progetto sono:
+      - Definire pratiche da integrare nei sistemi di gestione della qualità delle agenzie educative e formative, affinché le persone con disabilità fisiche siano considerate una categoria ordinaria di utenti.
+      - Progettare modelli e ambienti Web accessibili, destinati a insegnanti e formatori di ogni livello: formazione professionale, università e scuola secondaria.
+      - Favorire il superamento della segregazione professionale delle persone con disabilità fisiche.
+      - Realizzare un sistema informativo permanente su Internet, contenente i risultati del progetto e informazioni sulle strutture di formazione professionale rivolte alle persone con disabilità.
+
+      Il progetto si articola nelle seguenti macro-attività:
+      - Ricerca internazionale preliminare sulle pratiche più efficaci per favorire l'integrazione delle persone con disabilità fisiche nella formazione professionale.
+      - Analisi dello stato dell'arte sull'accessibilità del Web per le persone con disabilità fisiche nei Paesi partner.
+      - Sviluppo di un modello di progettazione di materiali formativi accessibili, destinati alla formazione professionale, universitaria e scolastica, attraverso PC e Internet, con la realizzazione di pagine Web adattive.
+      - Realizzazione di interfacce software che consentano alle persone con disabilità di utilizzare le periferiche e i dispositivi disponibili per PC, tra cui dispositivi ottici, sistemi di sintesi vocale e trasduttori di movimento.
+      - Progettazione e realizzazione di procedure da integrare nei sistemi di gestione della qualità delle agenzie di istruzione e formazione.
+      - Progettazione di un curriculum di formazione professionale per il settore produttivo audiovisivo e multimediale, come esempio di applicazione della formazione a distanza e delle tecnologie Web a favore delle persone con disabilità.
+      - Progettazione e realizzazione di moduli formativi coerenti con il curriculum definito.
+      - Sviluppo di uno strumento per valutare l'efficacia dell'apprendimento attraverso i prodotti formativi realizzati.
+      - Sperimentazione del modello di formazione professionale.
+      - Definizione di modalità per informare i potenziali utenti del modello formativo.
+      - Realizzazione di attività di disseminazione durante il progetto e pianificazione delle iniziative successive alla sua conclusione.
+
+      La disseminazione costituisce un'attività trasversale all'intero progetto e prevede la diffusione ciclica dei risultati intermedi e finali attraverso modelli condivisi e adottabili da tutti i partner. Comprende inoltre un modello di valutazione dinamica della qualità e dell'efficacia delle attività di disseminazione. Il trasferimento dei risultati e delle buone pratiche è destinato anche ad altri ambiti nei quali è prevista la formazione delle persone con disabilità fisiche, inclusi i contesti lavorativi.
+
+    en: |
+      WHITE – Web for Handicap Integrated Training Environment is a project funded by the European Union, aimed at improving education and training systems so that they are inclusive of people with physical disabilities, particularly visually impaired people and individuals with upper-limb disabilities or mobility impairments.
+
+      The proposal focuses on vocational training and is aligned with European initiatives promoting the social inclusion of disadvantaged people and people with disabilities, including through the use of information and communication technologies (ICT) and the Internet. The project aims to involve as many public and private training stakeholders as possible in developing an integrated territorial framework for genuinely inclusive vocational training. Representatives of professional associations, voluntary organisations and local health authorities are also involved in this initiative.
+
+      The project's overall objectives are:
+      - To define practices for inclusion in the quality management systems of educational and training organisations, so that people with physical disabilities are considered an ordinary category of users.
+      - To design accessible Web-based models and environments for teachers and trainers at all levels, including vocational training, universities and secondary schools.
+      - To help overcome the occupational segregation of people with physical disabilities.
+      - To establish a permanent online information system containing the project's results and information about vocational training facilities for people with disabilities.
+
+      The project is structured around the following main activities:
+      - Preliminary international research into the most effective practices for integrating people with physical disabilities into vocational training.
+      - An assessment of the state of the art in Web accessibility for people with physical disabilities in the partner countries.
+      - Development of a design model for accessible training materials at vocational, university and school levels, delivered through PCs and the Internet, including the creation of adaptive Web pages.
+      - Development of software interfaces enabling people with disabilities to use available PC peripherals and assistive devices, including optical devices, speech synthesis systems and motion transducers.
+      - Design and implementation of procedures to be incorporated into the quality management systems of education and training organisations.
+      - Design of a vocational training curriculum for the audiovisual and multimedia production sector, as an example of the application of distance learning and Web technologies for people with disabilities.
+      - Design and development of training modules based on the defined curriculum.
+      - Development of a tool to assess learning effectiveness through the training products created.
+      - Testing of the vocational training model.
+      - Definition of methods for informing potential users about the vocational training model.
+      - Implementation of dissemination activities throughout the project and planning of further dissemination activities after its completion.
+
+      Dissemination is a cross-cutting activity throughout the project. It involves the ongoing circulation of intermediate and final results through shared models that can be adopted by all partners. It also includes a dynamic evaluation model to assess the quality and effectiveness of dissemination activities. The transfer of results and good practices is intended to benefit other areas in which training for people with physical disabilities is provided, including workplace environments.
+  keywords:
+    it: ''
+    en: ''
+  Periodo:
+    it: 2003 - 2005
+    en: 2003 - 2005
+  Inizio:
+    it: 01/11/2003
+    en: 01/11/2003
+  Fine:
+    it: 30/11/2005
+    en: 30/11/2005
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Leonardo da Vinci
+    en: Leonardo da Vinci
+  Tipo di finanziamento:
+    it: Programmi di formazione da bandi europei e internazionali/esteri
+    en: Training programmes funded by European and international/foreign calls
+  Finanziatore:
+    it: Commissione Europea
+    en: European Commission
+  Importo (euro):
+    it: ''
+    en: ''
+  Programme Details:
+    it: Programma Europeo Leonardo da Vinci
+    en: Programma Europeo Leonardo da Vinci
+  Partner:
+    it: Consorzio europeo WHITE | Università degli Studi di Salerno
+    en: Consorzio europeo WHITE | Università degli Studi di Salerno
+  Link:
+    it: ''
+    en: ''
+  logos: 
+    progetto: /assets/media/2c4c512dc6bc66-logo-unioneeuropea-alta-definizione.jpg
+    partner:
+     
+  
+  
+- id: innova-regional-competence-centre-for-the-development-and-transfer-of-innovation-in-cultural-and-environmental-heritage
+  source_row: 28
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Coordinatore
+    en: Coordinator
+  Titolo:
+    it: INNOVA – Centro Regionale di Competenza per lo Sviluppo e il Trasferimento dell'Innovazione Applicata ai Beni Culturali e Ambientali
+    en: INNOVA – Regional Competence Centre for the Development and Transfer of Innovation in Cultural and Environmental Heritage
+  Acronimo:
+    it: 'INNOVA'
+    en: 'INNOVA'
+  Descrizione:
+    it: Il Centro di Competenza ha l’obiettivo di creare una rete che integra e rafforza gruppi di ricercatori che fanno riferimento a tutte le aree tecnico - scientifiche coinvolte nello sviluppo e nel trasferimento dell’innovazione ai Beni Culturali e Ambientali. Obiettivo delle attività coordinate da Vittorio Scarano è studiare ed applicare tecnologie e metodologie di progetto di ambienti 3D che si dimostrino sufficientemente stabili ed assestate per essere di utilizzo per la realizzazione di rappresentazioni 3D da associare a risorse culturali fruibili da remoto e da locale con terminali di diversa capacità.
+    en: The Competence Center aims to create a network that integrates and strengthens groups of researchers working across all technical and scientific fields involved in the development and transfer of innovation to the cultural and environmental heritage sectors. The goal of the activities coordinated by Vittorio Scarano is to study and apply technologies and methodologies for designing 3D environments that are sufficiently stable and mature to be used for creating 3D representations associated with cultural resources that can be accessed both remotely and locally using devices with varying capabilities.
+  keywords:
+    it: ''
+    en: ''
+  Periodo:
+    it: 2003 - 2005
+    en: 2003 - 2005
+  Inizio:
+    it: 01/10/2003
+    en: 01/10/2003
+  Fine:
+    it: 30/09/2005
+    en: 30/09/2005
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: Regional funds (Campania Region)
+    en: Regional funds (Campania Region)
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi regionali, comunali ed enti locali
+    en: Funding from regional, municipal and local authority calls
+  Finanziatore:
+    it: Regione Campania
+    en: Regione Campania
+  Importo (euro):
+    it: ''
+    en: ''
+  Programme Details:
+    it: Fondi Regionali Regione Campania – Centri Regionali di Competenza
+    en: Fondi Regionali Regione Campania – Centri Regionali di Competenza
+  Partner:
+    it: Centro Regionale di Competenza INNOVA | Università degli Studi di Salerno
+    en: Centro Regionale di Competenza INNOVA | Università degli Studi di Salerno
+  Link:
+    it:
+      - label: Website
+        url: https://iris.cnr.it/handle/20.500.14243/194685
+    en:
+      - label: Website
+        url: https://iris.cnr.it/handle/20.500.14243/194685
+  logos: 
+    progetto: 
+    partner:
+      - /assets/media/32516aa79d46fa-logo-regcampania-alta-definizione.jpg
+      - /assets/media/c39abf28c127ce-italy.png
+
+- id: webminds-wide-scale-broadband-middleware-for-network-distributed-services
+  source_row: 29
+  Loghi:
+    it: ''
+    en: ''
+  Responsabile:
+    it: Scarano Vittorio
+    en: Scarano Vittorio
+  Ruolo:
+    it: Partner
+    en: Partner
+  Titolo:
+    it: WEBMINDS – Wide-scalE, Broadband, MIddleware for Network Distributed Services
+    en: WEBMINDS – Wide-scalE, Broadband, MIddleware for Network Distributed Services
+  Acronimo:
+    it: 'WEBMINDS'
+    en: 'WEBMINDS'
+  Descrizione:
+    it: Si tratta di un progetto di ricerca triennale (con proroga di un anno), nato per iniziativa del CINI, concluso a fine ottobre 2006, riguardante il Middleware per servizi evoluti su sistemi distribuiti wired-wireless di grandi dimensioni.L'obiettivo principale del progetto è stato lo studio e la messa a punto di una infrastruttura middleware che fornisce un supporto sicuro, affidabile e continuamente disponibile per l'accesso alle informazioni da parte di terminali fissi e mobili, con dimostrazione della sua efficacia mediante applicazioni di accesso e dati condivisi e di content delivery multimediale. L'architettura prevede una molteplicità di server e di proxy autonomi e geograficamente distribuiti, cooperanti tra loro anche secondo il paradigna peer-to-peer, per fornire molteplici servizi quali memorizzazione, accesso e aggiornamento di dati in una forma scalabile, facilmente riconfigurabile in base alle esigenze.Con il CINI capofila, hanno partecipato al progetto quattro Unità
+      di Ricerca CINI, guidate dai professori Chiola (università di Genova), Davoli (Università di Bologna), Mancini (Università di Roma "La Sapienza") Iannello, Università di Napoli "Federico II") e quattro Unità di Ricerca presso le Università di Salerno, Statale di Milano, Piemonte Orientale, Modena e Reggio Emilia.
+    en: This was a three-year research project (with a one-year extension), launched at the initiative of CINI and completed at the end of October 2006, focusing on middleware for advanced services on large-scale wired-wireless distributed systems.The main objective of the project was to study and develop a middleware infrastructure that provides secure, reliable, and continuously available support for accessing information from fixed and mobile terminals, demonstrating its effectiveness through applications for data access and sharing, as well as multimedia content delivery. The architecture consists of a multitude of autonomous, geographically distributed servers and proxies that cooperate with one another—including via a peer-to-peer paradigm—to provide multiple services such as data storage, access, and updating in a scalable manner that is easily reconfigurable according to needs.
+  keywords:
+    it: ''
+    en: ''
+  Periodo:
+    it: 2002 - 2005
+    en: 2002 - 2005
+  Inizio:
+    it: 01/01/2002
+    en: 01/01/2002
+  Fine:
+    it: 31/12/2005
+    en: 31/12/2005
+  Proroga:
+    it: ''
+    en: ''
+  Stato:
+    it: Concluso
+    en: Completed
+  Programme:
+    it: FIRB (MIUR)
+    en: FIRB (MIUR)
+  Tipo di finanziamento:
+    it: Finanziamenti da bandi nazionali Ministeriali ed altri EEPP
+    en: Funding from national ministerial calls and other public entities
+  Finanziatore:
+    it: MIUR – Ministero dell'Istruzione, dell'Università e della Ricerca
+    en: MIUR – Ministero dell'Istruzione, dell'Università e della Ricerca
+  Importo (euro):
+    it: ''
+    en: ''
+  Programme Details:
+    it: FIRB – Fondo per gli Investimenti della Ricerca di Base (MIUR)
+    en: FIRB – Fondo per gli Investimenti della Ricerca di Base (MIUR)
+  Partner:
+    it: Università di Genova (lead partner) | Università di Bologna | Università di Roma "La Sapienza" | Università di Napoli Federico II | Università di Salerno | Università degli Studi di Milano | Università del Piemonte Orientale | Università di Modena e Reggio Emilia
+    en: University of Genoa (lead partner) | University of Bologna | Sapienza University of Rome | University of Naples Federico II | University of Salerno | University of Milan | University of Eastern Piedmont (Università del Piemonte Orientale) | University of Modena and Reggio Emili
+    
+  Link:
+    it: https://www.consorzio-cini.it/index.php/it/progetti-naz-reg-2/198-web-minds-wide-scale-broadband-middleware-for-network-distributed-services
+    en: https://www.consorzio-cini.it/index.php/it/progetti-naz-reg-2/198-web-minds-wide-scale-broadband-middleware-for-network-distributed-services
+  
+  logos:
+    progetto: 
+    partner:
+      - /assets/media/d4338e80706013-mur-logo.png
+      - /assets/media/44583057a10036-italy-1.png
