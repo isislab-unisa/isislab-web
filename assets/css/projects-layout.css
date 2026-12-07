@@ -400,6 +400,9 @@
   .projects-filters {
     grid-template-columns: 1fr;
   }
+   .projects-year-group .projects-grid {
+    grid-template-columns: 1fr;
+  }
 
   .project-card {
     padding: 18px;
