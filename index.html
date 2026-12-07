@@ -165,8 +165,25 @@ description: "ISISLab: calcolo scalabile, collaborazione aperta e tecnologie imm
 <div class="wp-block-post-date has-xs-font-size">{{ item.date }}</div>
 
 <h3 class="wp-block-post-title has-large-font-size">
-<a href="{{ seminar_path | relative_url }}">{{ item.title }}</a>
+<a href="{{ seminar_path | relative_url }}">{% if item.talks.size == 1 %}{{ item.talks.first.title }}{% else %}{{ item.title }}{% endif %}</a>
 </h3>
+
+{% if item.talks.size == 1 and item.talks.first.speakers %}
+  <p class="seminar-speakers">
+    {{ item.talks.first.speakers | join: " e " }}
+  </p>
+{% elsif item.speakers %}
+  <p class="seminar-speakers">
+    {{ item.speakers | join: " e " }}
+  </p>
+{% endif %}
+
+{% if item.time %}
+  <p class="seminar-time">
+    <strong>Orario:</strong> {{ item.time | slice: 0, 5 }}
+  </p>
+{% endif %}
+
 
 {% if item.description %}
 <p class="wp-block-post-excerpt__excerpt">{{ item.description | markdownify | strip_html | normalize_whitespace | truncate: 180 }}</p>

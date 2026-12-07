@@ -17,9 +17,19 @@ title: ""
         {% endunless %}
       {% endfor %}
     {% endcapture %}
-    <h1>Seminari – {{ speaker_names | strip }}</h1>
+    {% if page.speakers.size == 1 %}
+      <h1>Seminario di {{ speaker_names | strip }}</h1>
+    {% else %}
+      <h1>Seminari di {{ speaker_names | strip }}</h1>
+    {% endif %}
   {% else %}
     <h1>{{ page.title }}</h1>
+  {% endif %}
+
+  {% if page.talks and page.talks.size > 0 %}
+    {% for talk in page.talks %}
+      <h2>{{ talk.title }}</h2>
+    {% endfor %}
   {% endif %}
 
   <p class="press-source">

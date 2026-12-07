@@ -50,7 +50,7 @@ layout: page
           {% if item.talks.size > 1 %}
             <h3>Seminari – {{ speaker_names | strip }}</h3>
           {% else %}
-            <h3>{{ item.title }}</h3>
+            <h3>{{ item.talks.first.title }}</h3>
           {% endif %}
 
           {% if item.talks %}
