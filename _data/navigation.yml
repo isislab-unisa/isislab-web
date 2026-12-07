@@ -23,10 +23,10 @@
     - title: Systematic Literature Reviews
       url: /systematic-literature-reviews/
 - title: Progetti
-  url: /progetti/
+  url: /gestione-progetti/
   children:
     - title: Tutti i progetti
-      url: /progetti/
+      url: /gestione-progetti/
     - title: Progetti con le scuole
       url: /progetti-con-le-scuole/
     - title: Public engagement
