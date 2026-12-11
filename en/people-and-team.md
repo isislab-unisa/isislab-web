@@ -15,7 +15,13 @@ Research topics include cloud and edge computing, large-scale simulation, open d
 
 Meet the research community, explore current projects and discover opportunities to collaborate.
 
-
+<div class="team-group-photo">
+  <img
+    src="{{ '/assets/media/isislab-groups.jpg' | relative_url }}"
+    alt="Foto di gruppo del laboratorio ISISLab"
+    loading="lazy"
+    onclick="openTeamPhoto(this)">
+</div>
 ## Our research community
 
 {% include people-grid.html %}

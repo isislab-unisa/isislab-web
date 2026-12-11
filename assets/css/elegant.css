@@ -58,6 +58,25 @@ body { color:#182638;background:#fafbfc;-webkit-font-smoothing:antialiased; }
 .research-legend a:nth-child(3) i{color:var(--research-visualization)}
 /* People — refined portrait index sourced from the original laboratory website. */
 .people-intro {color:#68798a;font-size:14px;line-height:1.7;margin:.5rem 0 2.2rem;}
+
+/* Foto di gruppo ISISLab */
+.team-group-photo {
+  width: 100%;
+  margin: 0 auto 2.5rem;
+  border: 1px solid rgba(32,57,81,.115);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(0,0,0,.06);
+}
+
+.team-group-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: inherit;
+}
+
 .people-section {margin-top:2.6rem;}
 .prose .people-section h2 {margin:0 0 1.25rem;font-size:clamp(22px,2.3vw,29px);font-weight:650;}
 .people-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;}
@@ -109,3 +128,44 @@ body { color:#182638;background:#fafbfc;-webkit-font-smoothing:antialiased; }
 .media-date {background:#edf4f7;color:#40768d;letter-spacing:.035em;font-weight:650;}
 .news-list-item {padding:25px 27px;}
 .home-press-item>img {background:#f4f6f7;}
+
+/* Lightbox foto di gruppo */
+.team-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(15, 25, 38, .88);
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.team-lightbox.is-visible {
+  display: flex;
+}
+
+.team-lightbox img {
+  max-width: 95%;
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,.35);
+}
+
+.team-lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 28px;
+  color: white;
+  font-size: 38px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.team-group-photo img {
+  cursor: zoom-in;
+}

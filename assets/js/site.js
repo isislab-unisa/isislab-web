@@ -53,5 +53,41 @@
       });
     }, { threshold: 0.08 });
     document.querySelectorAll('.lab-reveal').forEach(el => observer.observe(el));
-  } else {document.querySelectorAll('.lab-reveal').forEach(el => el.classList.add('is-visible'));}
+  } else {document.querySelectorAll('.lab-reveal').forEach(el => el.classList.add('is-visible'));
+
+  }
+  // Lightbox foto di gruppo ISISLab
+  window.openTeamPhoto = function (img) {
+    let lightbox = document.querySelector('.team-lightbox');
+
+    if (!lightbox) {
+      lightbox = document.createElement('div');
+      lightbox.className = 'team-lightbox';
+      lightbox.innerHTML = `
+        <button class="team-lightbox-close" aria-label="Chiudi">&times;</button>
+        <img src="" alt="">
+      `;
+      document.body.appendChild(lightbox);
+
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox ||
+            e.target.classList.contains('team-lightbox-close')) {
+          lightbox.classList.remove('is-visible');
+        }
+      });
+    }
+
+    const enlargedImage = lightbox.querySelector('img');
+    enlargedImage.src = img.src;
+    enlargedImage.alt = img.alt;
+
+    lightbox.classList.add('is-visible');
+  };
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      document.querySelector('.team-lightbox')?.classList.remove('is-visible');
+    }
+  });
+  
 })();
